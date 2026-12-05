@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ДОЛГОЛЕТИЕ · Longevity Mountain Oasis | Автономный кластер в Мезмае (750 м)</title>
+  <meta name="description" content="Первый в мире полностью автономный научно-климатический кластер активного долголетия в горах Мезмая (750 м н.у.м., река Курджипс). Доказательная геронтология, микро-ГЭС Net-Zero, 100% бездолговая модель." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- БЛОК 0А: ТЕЛЕМЕТРИЧЕСКАЯ СТРОКА ПРОЕКТА -->
+  <div class="telemetry-bar">
+    <div class="container telemetry-inner">
+      <div class="telemetry-items">
+        <span><span class="live-dot"></span><strong>КЛАСТЕР «ДОЛГОЛЕТИЕ»</strong> · п. Мезмай, Апшеронский р-н, КК</span>
+        <span>ВЫСОТА: <strong class="bio-text">750 М Н.У.М.</strong></span>
+        <span>ЭФФЕКТ ЛЕНАРДА: <strong class="bio-text">10 000–35 000 ИОНОВ/СМ³</strong></span>
+      </div>
+      <div class="telemetry-items">
+        <span>МИКРО-ГЭС КУРДЖИПС: <strong class="gold-text">125–200 кВт (Net-Zero)</strong></span>
+        <span>КРЕДИТЫ: <strong class="bio-text">$0 (100% Direct Equity)</strong></span>
+        <span>ПЕРВАЯ ОЧЕРЕДЬ: <strong class="gold-text">50–100 РЕЗИДЕНТОВ / 40 ЮНИТОВ</strong></span>
+      </div>
+    </div>
+  </div>
+
+  <!-- БЛОК 0Б: ШАПКА САЙТА И НАВИГАЦИЯ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M3 20h18L13.5 6l-3.8 6.5-2.7-3.5L3 20z" />
+            <circle cx="17.5" cy="6.5" r="2" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-name">ДОЛГОЛЕТИЕ</div>
+          <div class="brand-sub">Longevity Mountain Oasis · Мезмай 750 м</div>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Основная навигация">
+        <a class="nav-link" href="#manifesto">Манифест</a>
+        <a class="nav-link" href="#mezmay">Мезмай 750 м</a>
+        <a class="nav-link" href="#architecture">Резиденции</a>
+        <a class="nav-link" href="#biomarkers">Наука и СПА</a>
+        <a class="nav-link" href="#hydro">ГЭС Net-Zero</a>
+        <a class="nav-link" href="#economics">Финансы и Право</a>
+        <a class="nav-link" href="#syndicate">Ретрит и План</a>
+        <div class="nav-dropdown">
+          <button id="allSectionsBtn" class="nav-link" type="button" aria-expanded="false" aria-controls="allSectionsMenu">Все разделы ▾</button>
+          <div id="allSectionsMenu" class="nav-dropdown-menu" role="menu">
+            <a class="nav-link" href="#manifesto">01 · Научный манифест</a>
+            <a class="nav-link" href="#mezmay">02 · Мезмай и высота 750 м</a>
+            <a class="nav-link" href="#architecture">03 · Биофильные резиденции</a>
+            <a class="nav-link" href="#wellness">04 · Скальный велнес-центр</a>
+            <a class="nav-link" href="#biomarkers">05 · Протокол биомаркеров</a>
+            <a class="nav-link" href="#circadian">06 · Циркадный протокол дня</a>
+            <a class="nav-link" href="#hydro">07 · Автономия микро-ГЭС</a>
+            <a class="nav-link" href="#economics">08 · Бездолговая экономика</a>
+            <a class="nav-link" href="#charter">09 · Устав ЗПК «Долголетие»</a>
+            <a class="nav-link" href="#syndicate">10 · Синдикат и тест-ретрит</a>
+            <a class="nav-link" href="#roadmap">11 · Земля и нулевой цикл</a>
+            <a class="nav-link" href="#gallery">12 · Галерея визуализаций</a>
+            <a class="nav-link" href="#apply">13 · Анкета Этическому совету</a>
+          </div>
+        </div>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="Переключить тему"></button>
+        <a href="#apply" class="btn btn-gold" style="padding: 9px 16px; font-size: 0.8rem;">Подать заявку</a>
+        <button id="mobileMenuBtn" class="icon-btn mobile-menu-btn" type="button" aria-label="Открыть меню">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <a class="nav-link" href="#manifesto">Манифест</a>
+      <a class="nav-link" href="#biomarkers">Наука и биомаркеры</a>
+      <a class="nav-link" href="#mezmay">Локация Мезмай 750 м</a>
+      <a class="nav-link" href="#architecture">Архитектура и виллы</a>
+      <a class="nav-link" href="#wellness">Скальный велнес-центр</a>
+      <a class="nav-link" href="#hydro">Автономия ГЭС Курджипс</a>
+      <a class="nav-link" href="#circadian">Циркадный протокол</a>
+      <a class="nav-link" href="#economics">Экономика и членство</a>
+      <a class="nav-link" href="#charter">Устав ЗПК «Долголетие»</a>
+      <a class="nav-link" href="#syndicate">Синдикат и 3-дневный ретрит</a>
+      <a class="nav-link" href="#roadmap">Земля и дорожная карта</a>
+      <a class="nav-link" href="#apply">Подать заявку</a>
+    </div>
+  </header>
+
+  <!-- БЛОК 1: ПЕРВЫЙ ЭКРАН (HERO SECTION) -->
+  <section id="hero" class="hero">
+    <div class="hero-bg">
+      <img id="heroBgImg" src="assets/mezmay/cluster_panorama.jpg" alt="Аэропанорама кластера Долголетие в каньоне Мезмая" />
+    </div>
+    <div class="hero-scrim"></div>
+
+    <div class="container hero-content">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">НАУЧНО-КЛИМАТИЧЕСКИЙ ПРОРЫВ «ГОЛУБАЯ ЗОНА 2.0»</span>
+          <h1 class="hero-title">ДОЛГОЛЕТИЕ</h1>
+          <p class="hero-subtitle">Первый в мире автономный научно-климатический оазис активного долголетия в горах Западного Кавказа</p>
+          <p class="hero-desc">
+            Междисциплинарный кластер на эталонной высоте <strong>750 метров над уровнем моря</strong> в закрытой горной котловине посёлка <strong>Мезмай</strong> (каньон реки Курджипс, Апшеронский район, Краснодарский край). Пространство для людей, уставших от токсичности, шума и гонки мегаполисов, созданное ради одной измеримой научной цели — радикального продления периода здоровой, ясной и активной жизни (<em>Healthspan</em>) и доказанного поворота биологического возраста вспять.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#apply" class="btn btn-gold">Запросить участие в 3-дневном ретрите в Мезмае</a>
+            <a href="#manifesto" class="btn btn-outline">Изучить научный протокол и мастер-план</a>
+          </div>
+        </div>
+
+        <div class="hero-switcher">
+          <div class="mono" style="font-size: 0.72rem; color: #ebd2a4; letter-spacing: 0.12em;">ПЕРЕКЛЮЧАТЕЛЬ ВИЗУАЛИЗАЦИЙ ПРОЕКТА</div>
+          <p id="heroVisualCaption" style="font-size: 0.88rem; color: #dbe4df; margin: 8px 0 0 0;">
+            Аэропанорама первой очереди кластера «Долголетие» в каньоне реки Курджипс: террасные виллы, консольный велнес-центр и подвесные модули.
+          </p>
+          <div class="hero-thumb-grid">
+            <button class="hero-thumb active" type="button"
+              data-src="assets/mezmay/cluster_panorama.jpg"
+              data-alt="Аэропанорама кластера Долголетие в Мезмае"
+              data-caption="Аэропанорама первой очереди кластера «Долголетие» в каньоне реки Курджипс: террасные виллы, консольный велнес-центр и подвесные модули.">
+              <img src="assets/mezmay/cluster_panorama.jpg" alt="Панорама каньона" />
+            </button>
+            <button class="hero-thumb" type="button"
+              data-src="assets/mezmay/website_showcase.jpg"
+              data-alt="Концепция веб-презентации Долголетие"
+              data-caption="Фирменный визуальный образ экополиса «Долголетие»: утренний туман над водопадами, скалы и архитектура без углеродного следа.">
+              <img src="assets/mezmay/website_showcase.jpg" alt="Витрина проекта" />
+            </button>
+            <button class="hero-thumb" type="button"
+              data-src="assets/mezmay/concept_panorama.jpg"
+              data-alt="Исходный мастер-концепт горного поселения"
+              data-caption="Концептуальная панорама горного амфитеатра: скальные эстакады по периметру, вертолётная площадка и каскадная ГЭС на водопадах.">
+              <img src="assets/mezmay/concept_panorama.jpg" alt="Концепт-панорама" />
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- КЛЮЧЕВЫЕ СЧЁТЧИКИ ДОВЕРИЯ -->
+      <div class="kpi-strip">
+        <div class="kpi-box">
+          <div class="kpi-val">750 м</div>
+          <div class="kpi-label">Идеальная высота умеренной физиологической адаптации н.у.м.</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">50–100 чел</div>
+          <div class="kpi-label">Камерное сообщество первой очереди (35–45 домохозяйств, 40 юнитов)</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">100% Net-Zero</div>
+          <div class="kpi-label">Полная автономия от бесплотинной микро-ГЭС Курджипс (125–200 кВт)</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">$0 кредитов</div>
+          <div class="kpi-label">100% бездолговая модель без банковских займов и процентов</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">12 мест</div>
+          <div class="kpi-label">Закрытый синдикат сооснователей-пайщиков ЗПК «Долголетие»</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-val">−5…−10 лет</div>
+          <div class="kpi-label">Целевой научный ориентир отката эпигенетических часов за 24 мес.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 2: НАУЧНЫЙ МАНИФЕСТ — ВЫЗОВ НОБЕЛЕВСКОГО УРОВНЯ -->
+  <section id="manifesto" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">01 · НАУЧНЫЙ МАНИФЕСТ И ПОСТАНОВКА ЗАДАЧИ</span>
+        <h2 class="section-title">От случайного долголетия традиционных «голубых зон» — к управляемой науке уровня Нобелевской премии</h2>
+        <p class="section-lead">
+          Традиционные «голубые зоны» мира (Сардиния, Икария, Окинава) сложились стихийно благодаря сочетанию горного рельефа, чистого воздуха, естественной активности, цельного питания и плотных социальных связей. Проект <strong>«Долголетие» («Голубая зона 2.0»)</strong> переводит этот феномен на уровень точной междисциплинарной биомедицины, климатофизики и биофильной инженерии.
+        </p>
+      </div>
+
+      <div class="grid grid-2" style="margin-bottom: 32px;">
+        <div class="card">
+          <div class="badge" style="color: var(--danger); border-color: rgba(248, 113, 113, 0.35); margin-bottom: 14px;">ПРОБЛЕМА · ХРОНИЧЕСКИЙ КРИЗИС МЕГАПОЛИСОВ</div>
+          <h3 class="card-title">Невидимая цена мегаполиса: −10…−15 лет активной жизни</h3>
+          <ul class="clean-list">
+            <li><strong>Токсический удар по клеткам:</strong> постоянное вдыхание ультрадисперсных частиц PM2.5, выхлопных газов и тяжёлых металлов запускает фоновое системное воспаление (<em>inflammaging</em>).</li>
+            <li><strong>Сенсорная и гормональная перегрузка:</strong> круглосуточный техногенный шум, световое загрязнение синим спектром экранов и отсутствие ночной темноты ломают выработку мелатонина и удерживают симпатическую нервную систему в хроническом стрессе.</li>
+            <li><strong>Иллюзия краткосрочного отдыха:</strong> классические клиники и санатории дают временную передышку на 2–3 недели, после чего человек возвращается в разрушающую городскую среду, и все биомаркеры откатываются назад.</li>
+          </ul>
+        </div>
+
+        <div class="card card-bio">
+          <div class="badge bio" style="margin-bottom: 14px;">НАУЧНОЕ РЕШЕНИЕ · КЛИНИЧЕСКАЯ КОГОРТА В НЕПРЕРЫВНОЙ СРЕДЕ</div>
+          <h3 class="card-title">Амбиция мирового открытия: публикации в Nature Aging и Cell</h3>
+          <ul class="clean-list bio">
+            <li><strong>Постоянная среда обитания с доказанным эффектом:</strong> не временный санаторий, а полномасштабный жилой и исследовательский кластер, где сама архитектура, вода, воздух и ритм жизни работают как круглосуточная терапия.</li>
+            <li><strong>Лонгитюдная научная когорта:</strong> все резиденты (с их согласия и в строго деперсонализированном виде) образуют первую в мире непрерывную когорту наблюдения в контролируемом идеальном горном микроклимате.</li>
+            <li><strong>Доказательная цель:</strong> публикация фундаментальных научных работ в журналах <em>Aging Cell</em>, <em>The Lancet Healthy Longevity</em>, <em>Cell</em> и <em>Nature Aging</em>, доказывающих возможность поворота эпигенетических часов вспять на <strong>5–10 лет за 2 года</strong> постоянного проживания в Мезмае.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ПЯТЬ МЕЖДИСЦИПЛИНАРНЫХ КОНТУРОВ -->
+      <h3 class="card-title" style="margin-bottom: 20px;">Пять междисциплинарных контуров системы «Голубая зона 2.0»</h3>
+      <div class="grid grid-5">
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.75rem; margin-bottom: 8px;">КОНТУР 01 · ТЕЛО</div>
+          <h4 style="margin: 0 0 10px 0; font-size: 1.05rem;">Климатотерапия и физиология</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">
+            Контролируемое воздействие высоты 750 м (HIF-1α), хвойных фитонцидов, гидроаэроионов водопадов и живой родниковой воды на митохондрии, сосуды и пассивный трекинг HRV, сна и кортизола.
+          </p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.75rem; margin-bottom: 8px;">КОНТУР 02 · ПСИХИКА</div>
+          <h4 style="margin: 0 0 10px 0; font-size: 1.05rem;">Психоэкология и декомпрессия</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">
+            Возвращение естественных закатно-рассветных циклов и глубокой выработки мелатонина за 2–3 недели; замещение городского шума звуками ручьёв и ветра; переход к культуре <em>Slow Living</em>.
+          </p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.75rem; margin-bottom: 8px;">КОНТУР 03 · ПРОСТРАНСТВО</div>
+          <h4 style="margin: 0 0 10px 0; font-size: 1.05rem;">Биофильная урбанистика</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">
+            Низкоэтажные дома из местного камня и дерева; <em>Nudge Architecture</em> — сеть горных терренкуров на 10 000–15 000 шагов в день без принуждения; полный запрет ДВС внутри периметра.
+          </p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.75rem; margin-bottom: 8px;">КОНТУР 04 · СМЫСЛ</div>
+          <h4 style="margin: 0 0 10px 0; font-size: 1.05rem;">Социальный капитал и Икигай</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">
+            Сплочённое сообщество на 50–100 человек по «числу Данбара», исключающее социальную изоляцию; оранжереи, мастерские, чайные павильоны, амфитеатр и совместные творческие и научные проекты.
+          </p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.75rem; margin-bottom: 8px;">КОНТУР 05 · МЕТАБОЛИЗМ</div>
+          <h4 style="margin: 0 0 10px 0; font-size: 1.05rem;">Ресурсы и питание 0-км</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">
+            Каптаж природных родников с естественной фильтрацией в скальных породах, пермакультурные сады, аптекарские огороды с эндемиками и террасное органическое земледелие без пестицидов.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 3: ЛОКАЦИЯ МЕЗМАЙ, ФИЗИОЛОГИЯ 750 М И ТОПОГРАФИЯ -->
+  <section id="mezmay" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow bio">02 · ГЕОГРАФИЯ, КЛИМАТОФИЗИКА И ТОПОГРАФИЯ</span>
+        <h2 class="section-title">Посёлок Мезмай на высоте 750 метров: природный щит, эффект Ленарда и мягкий высотный гормезис</h2>
+        <p class="section-lead">
+          Мезмайская котловина в бассейне реки <strong>Курджипс</strong> (Апшеронский район, Краснодарский край) закрыта с трёх сторон хребтами <strong>Гуама</strong>, <strong>Азиш-Тау</strong> и отвесным скальным уступом в стилистике <strong>Орлиной полки</strong>. Этот скальный амфитеатр образует герметичный микроклиматический карман, полностью защищённый от «норд-остов», степных суховеев и смога равнин Кубани.
+        </p>
+      </div>
+
+      <!-- ИНТЕРАКТИВНЫЙ СИМУЛЯТОР ФИЗИОЛОГИИ ВЫСОТЫ -->
+      <div class="card card-bio" style="margin-bottom: 32px;">
+        <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 20px;">
+          <div>
+            <div class="mono bio-text" style="font-size: 0.75rem;">ИНТЕРАКТИВНЫЙ ФИЗИОЛОГИЧЕСКИЙ АУДИТ ВЫСОТЫ</div>
+            <h3 id="altTitle" class="card-title" style="margin: 4px 0 0 0;">Мезмай, каньон Курджипса (750 м): физиологический оптимум «Долголетия»</h3>
+          </div>
+          <div class="tabs" style="margin: 0;">
+            <button class="tab-btn bio" type="button" data-altitude="0">0 м · Мегаполис</button>
+            <button class="tab-btn bio active" type="button" data-altitude="750">750 м · Мезмай (Оптимум)</button>
+            <button class="tab-btn bio" type="button" data-altitude="2800">2800 м · Высокогорье</button>
+          </div>
+        </div>
+
+        <div class="grid grid-4">
+          <div style="background: var(--bg-primary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+            <div class="mono muted-text" style="font-size: 0.72rem;">ПАРЦИАЛЬНОЕ ДАВЛЕНИЕ O₂</div>
+            <div id="altPo2" style="font-size: 0.92rem; margin-top: 6px; font-weight: 600;">~91.8% от уровня моря (мягкая интервальная стимуляция без горной болезни)</div>
+          </div>
+          <div style="background: var(--bg-primary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+            <div class="mono muted-text" style="font-size: 0.72rem;">ФАКТОР HIF-1α И МИТОХОНДРИИ</div>
+            <div id="altHif" style="font-size: 0.92rem; margin-top: 6px; font-weight: 600;">Мягкая активация HIF-1α: стимуляция эритропоэтина, капилляризация миокарда и митохондриальный биогенез</div>
+          </div>
+          <div style="background: var(--bg-primary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+            <div class="mono muted-text" style="font-size: 0.72rem;">ЧИСТОТА ВОЗДУХА И ЭКРАН</div>
+            <div id="altPm" style="font-size: 0.92rem; margin-top: 6px; font-weight: 600;">Нулевой уровень PM2.5, тройной щит хребтов Гуама, Азиш-Тау и Орлиной полки</div>
+          </div>
+          <div style="background: var(--bg-primary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+            <div class="mono muted-text" style="font-size: 0.72rem;">АЭРОИОНЫ И ФИТОНЦИДЫ</div>
+            <div id="altIons" style="font-size: 0.92rem; margin-top: 6px; font-weight: 600;">10 000 – 35 000 ионов/см³ (эффект Ленарда от водопадов + пихтовые фитонциды)</div>
+          </div>
+        </div>
+        <p id="altSummary" style="margin: 18px 0 0 0; font-size: 0.96rem; color: var(--text-secondary);">
+          Золотая середина физиологии: отсутствует риск гипоксического истощения высокогорья, но организм круглосуточно тренирует сосуды, митохондрии и иммунитет в абсолютно чистом воздухе.
+        </p>
+      </div>
+
+      <!-- ФАКТОРЫ КЛИМАТА + ТРАНСПОРТНАЯ ДЕКОМПРЕССИЯ -->
+      <div class="grid grid-3" style="margin-bottom: 36px;">
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 6px;">РЕЛИКТОВАЯ БИОСФЕРА И ВОДОПАДЫ</div>
+          <h3 class="card-title">Фитонциды и каскады Курджипса</h3>
+          <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">
+            Плотные леса <strong>кавказской пихты</strong> (<em>Abies nordmanniana</em>), бука, самшита и ягодного тиса насыщают воздух смолистыми фитонцидами. А водопады <strong>Исиченко</strong>, <strong>Чинарский</strong> и <strong>Университетский</strong> непрерывно расщепляют воду, генерируя 10 000–35 000 отрицательных аэроионов на см³ (эффект Ленарда).
+          </p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 6px;">КАРСТОВЫЕ РОДНИКИ ЛАГО-НАКИ</div>
+          <h3 class="card-title">Живая скальная гидрология</h3>
+          <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">
+            Питьевая вода поступает гравитационным самотёком путём каптажа реликтовых скальных родников Лагонакского нагорья. Вода фильтруется сквозь горные известняки, обладает оптимальным соотношением кальция и магния и отрицательным окислительно-восстановительным потенциалом (ОВП).
+          </p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 6px;">ЛОГИСТИКА И ЗАПРЕТ ДВС</div>
+          <h3 class="card-title">Транспортная декомпрессия</h3>
+          <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">
+            Контролируемый въезд со стороны Апшеронского района / ст. Нижегородской отсекает праздный поток туристов. Внешний транспорт уходит в скальный тоннель и на периметральный паркинг. Внутри — только терренкуры, велосипеды, электрокары и фуникулёры; на скале — вертолётная площадка санавиации.
+          </p>
+        </div>
+      </div>
+
+      <!-- СХЕМА-РАЗРЕЗ РЕЛЬЕФА МЕЗМАЯ (SVG) И ТАБЛИЦА 4 СЕКТОРОВ -->
+      <div class="card" style="margin-bottom: 24px;">
+        <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 8px;">ТОПОГРАФИЧЕСКИЙ ПРОФИЛЬ КАНЬОНА КУРДЖИПСА (600–800 М)</div>
+        <div style="width: 100%; overflow-x: auto;">
+          <svg viewBox="0 0 1100 280" style="width: 100%; min-width: 720px; height: auto; display: block;" role="img" aria-label="Топографический разрез посадки объектов в Мезмае">
+            <defs>
+              <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="rgba(56,201,168,0.12)" />
+                <stop offset="100%" stop-color="rgba(6,16,14,0)" />
+              </linearGradient>
+              <linearGradient id="rockGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#1a332d" />
+                <stop offset="100%" stop-color="#091512" />
+              </linearGradient>
+            </defs>
+            <rect width="1100" height="280" fill="url(#skyGrad)" rx="12" />
+            <!-- Elevation lines -->
+            <line x1="20" y1="50" x2="1080" y2="50" stroke="rgba(214,179,124,0.16)" stroke-dasharray="4 6" />
+            <text x="26" y="44" fill="#d6b37c" font-family="monospace" font-size="11">800 м · Верхнее солнечное плато</text>
+            <line x1="20" y1="110" x2="1080" y2="110" stroke="rgba(214,179,124,0.16)" stroke-dasharray="4 6" />
+            <text x="26" y="104" fill="#d6b37c" font-family="monospace" font-size="11">750 м · Уровень Мезмая и Скального утёса</text>
+            <line x1="20" y1="175" x2="1080" y2="175" stroke="rgba(56,201,168,0.16)" stroke-dasharray="4 6" />
+            <text x="26" y="169" fill="#38c9a8" font-family="monospace" font-size="11">650 м · Вторая надпойменная терраса (вне зоны паводков)</text>
+            <!-- Terrain profile -->
+            <path d="M 0,60 L 220,65 L 340,168 L 490,175 L 545,235 L 620,235 L 680,120 L 790,115 L 920,62 L 1100,55 L 1100,280 L 0,280 Z" fill="url(#rockGrad)" stroke="#38c9a8" stroke-width="1.5" />
+            <!-- Kurdzhips river -->
+            <rect x="546" y="218" width="72" height="18" rx="4" fill="#22b8cf" opacity="0.7" />
+            <text x="582" y="254" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="11">р. Курджипс (600 м)</text>
+            <!-- Sector 4: Agropark -->
+            <rect x="65" y="45" width="130" height="20" rx="4" fill="rgba(56,201,168,0.22)" stroke="#38c9a8" />
+            <text x="130" y="59" text-anchor="middle" fill="#f4f0e8" font-family="sans-serif" font-size="11">Сектор 4: Агропарк</text>
+            <!-- Sector 1: Terrace Villas -->
+            <rect x="355" y="148" width="120" height="20" rx="4" fill="rgba(214,179,124,0.25)" stroke="#d6b37c" />
+            <text x="415" y="162" text-anchor="middle" fill="#f4f0e8" font-family="sans-serif" font-size="11">Сектор 1: 34 Виллы</text>
+            <!-- 100m water buffer indicator -->
+            <line x1="490" y1="138" x2="545" y2="138" stroke="#6ee7b7" stroke-width="1.5" />
+            <text x="518" y="132" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="10">100м зона</text>
+            <!-- Sector 3: Sky Capsule & Micro-Hydro -->
+            <line x1="490" y1="168" x2="675" y2="122" stroke="#ebd2a4" stroke-width="1.5" stroke-dasharray="3 3" />
+            <rect x="540" y="135" width="90" height="18" rx="4" fill="rgba(214,179,124,0.35)" stroke="#ebd2a4" />
+            <text x="585" y="148" text-anchor="middle" fill="#faf7f0" font-family="sans-serif" font-size="10">Sky Capsules</text>
+            <circle cx="545" cy="212" r="7" fill="#38c9a8" />
+            <text x="495" y="216" text-anchor="end" fill="#6ee7b7" font-family="monospace" font-size="10">Микро-ГЭС (H=18.5м)</text>
+            <!-- Sector 2: Cliff Wellness Center -->
+            <rect x="650" y="96" width="145" height="20" rx="4" fill="rgba(56,201,168,0.28)" stroke="#6ee7b7" />
+            <text x="722" y="110" text-anchor="middle" fill="#faf7f0" font-family="sans-serif" font-size="11">Сектор 2: Велнес-утёс</text>
+            <!-- Heliport / Tunnel -->
+            <rect x="935" y="42" width="125" height="20" rx="4" fill="rgba(214,179,124,0.2)" stroke="#d6b37c" />
+            <text x="997" y="56" text-anchor="middle" fill="#ebd2a4" font-family="sans-serif" font-size="10">Тоннель + Санавиация</text>
+          </svg>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Сектор рельефа Мезмая</th>
+              <th>Высотная отметка</th>
+              <th>Геологическая основа и безопасность</th>
+              <th>Назначение в генеральном плане</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Сектор 1: Вторая надпойменная терраса р. Курджипс</strong></td>
+              <td class="mono">620–670 м</td>
+              <td>Скальное основание, гравийно-галечниковый цоколь; приподнята на 12–15 м над урезом воды (вне зоны паводков). Пологий склон 5–8°.</td>
+              <td><strong>Основной жилой террасный квартал:</strong> 34 биоклиматических модуля (<em>Valley Studios</em> и <em>Cascade Villas</em>) за 100-метровой водоохранной зоной.</td>
+            </tr>
+            <tr>
+              <td><strong>Сектор 2: Юго-восточный скальный уступ</strong></td>
+              <td class="mono">730–770 м</td>
+              <td>Монолитные пласты верхнеюрского известняка высокой несущей прочности (стилистика Орлиной полки).</td>
+              <td><strong>Консольный научно-клинический и велнес-центр</strong> с панорамным инфинити-бассейном над ущельем и обзором на 270°.</td>
+            </tr>
+            <tr>
+              <td><strong>Сектор 3: Каньонный сужающийся створ</strong></td>
+              <td class="mono">600–650 м</td>
+              <td>Скальные прижимы Курджипса; естественный перепад высот 18.5 м на участке 420 м без возведения плотины.</td>
+              <td><strong>Бесплотинная деривационная микро-ГЭС</strong> (125–200 кВт) + <strong>6 подвесных мостовых модулей <em>Sky Capsule</em></strong> над потоком воды.</td>
+            </tr>
+            <tr>
+              <td><strong>Сектор 4: Пологий склон верхнего плато</strong></td>
+              <td class="mono">750–800 м</td>
+              <td>Плодородный карстово-лесной почвенный слой южной экспозиции с максимальной суточной инсоляцией.</td>
+              <td><strong>Пермакультурный агропарк</strong>, купольные оранжереи, аптекарские огороды, сеть пеших и конных терренкуров, ветрогенераторы на хребтах.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 4: БИОФИЛЬНАЯ АРХИТЕКТУРА И ТИПОЛОГИИ РЕЗИДЕНЦИЙ -->
+  <section id="architecture" class="section">
+    <div class="container" data-tab-group="residences">
+      <div class="section-header">
+        <span class="eyebrow">03 · БИОФИЛЬНАЯ УРБАНИСТИКА И 40 РЕЗИДЕНЦИЙ</span>
+        <h2 class="section-title">Архитектура как медицинский инструмент: 40 юнитов трёх форматов на 50–100 человек</h2>
+        <p class="section-lead">
+          Масштаб первой очереди (35–45 домохозяйств) строго соответствует «числу Данбара», исключая городскую анонимность. Градуированные горные терренкуры в сторону Гуамского и Курджипского ущелий встроены в повседневную логистику по принципу <em>Nudge Architecture</em> — резиденты естественно проходят <strong>10 000–15 000 шагов в день</strong>.
+        </p>
+      </div>
+
+      <!-- ЕДИНЫЕ СТАНДАРТЫ ЖИЛЬЯ -->
+      <div class="grid grid-4" style="margin-bottom: 32px;">
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">СВЕТОСРЕДА</div>
+          <h4 style="margin: 6px 0;">Циркадный спектр + Blackout</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Адаптивное освещение от бодрящего утра (6500K) до янтарного вечера (2700K–1800K) и 100% затемнение спален Blackout.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">ВОЗДУХ И ВЛАГА</div>
+          <h4 style="margin: 6px 0;">Приток из пихтового пояса</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Непрерывное кондиционирование свежим горным воздухом с автоматическим контролем влажности и подачей аэроионов.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">ГИГИЕНА ПОЛЕЙ</div>
+          <h4 style="margin: 6px 0;">Экранирование ЭМП</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Полное отсутствие электромагнитного шума в спальных зонах и переход на экранированные проводные сетевые протоколы.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">МАТЕРИАЛЫ</div>
+          <h4 style="margin: 6px 0;">Живой камень и массив</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Эксплуатируемые зелёные кровли, стабилизированный кавказский бук, ясень, мезмайский известняк, сланец и необработанный лён.</p>
+        </div>
+      </div>
+
+      <!-- ПЕРЕКЛЮЧАТЕЛЬ ТИПОВ РЕЗИДЕНЦИЙ -->
+      <div class="tabs">
+        <button class="tab-btn active" type="button" data-tab-target="cascade">1. Cascade Villa (14 юнитов · 125 + 40 м²)</button>
+        <button class="tab-btn" type="button" data-tab-target="valley">2. Valley Studio (20 юнитов · 70 + 18 м²)</button>
+        <button class="tab-btn" type="button" data-tab-target="sky">3. Sky Capsule (6 юнитов · 100 м² над каньоном)</button>
+      </div>
+
+      <!-- ТИП 1: CASCADE VILLA -->
+      <div class="tab-panel active" data-tab-panel="cascade">
+        <div class="card card-gold">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px; margin-bottom: 22px;">
+            <div>
+              <span class="badge gold">ФЛАГМАН У РЕКИ · 14 ЮНИТОВ (12 СОСНОВАТЕЛЕЙ + 2 КЛУБНЫХ)</span>
+              <h3 class="card-title" style="margin: 8px 0 0 0;">Cascade Villa — Двухуровневая каскадная вилла (110–140 м², база 125 м² + 40 м² терраса)</h3>
+            </div>
+            <div class="tabs" style="margin: 0;">
+              <button class="tab-btn active" type="button" data-villa-view="ext">Экстерьер в сумерках</button>
+              <button class="tab-btn" type="button" data-villa-view="int">3D-интерьер</button>
+              <button class="tab-btn" type="button" data-villa-view="plan">Поэтажная планировка</button>
+            </div>
+          </div>
+
+          <div class="grid grid-2" style="align-items: start;">
+            <div>
+              <div data-villa-pane="ext" class="media-frame" data-lightbox data-title="Экстерьер Cascade Villa в Мезмае" data-desc="Двухэтажная биоклиматическая вилла на второй надпойменной террасе с живой зелёной кровлей, кавказским буком, радиусным стеклом и купелью онсэн.">
+                <img src="assets/mezmay/cascade_villa_exterior.jpg" alt="Экстерьер Cascade Villa в сумерках" style="height: 390px;" />
+                <div class="media-caption">Вид на Cascade Villa со стороны каньона в сумерках: зелёная кровля, тёплый янтарный свет (2700K) и парящая терраса с кедровой купелью онсэн.</div>
+              </div>
+
+              <div data-villa-pane="int" class="media-frame" style="display: none;" data-lightbox data-title="3D-интерьер Cascade Villa" data-desc="Двусветная гостиная с балками из кавказского бука, дровяным камином в монолитной колонне из известняка, радиусным остеклением на каньон и выходом к термальной купели.">
+                <img src="assets/mezmay/cascade_villa_interior.jpg" alt="3D-интерьер Cascade Villa" style="height: 390px;" />
+                <div class="media-caption">3D-рендер гостиной второго света: балки из массива кавказского бука, известняковый камин, натуральный лён и вид на ущелье Курджипса.</div>
+              </div>
+
+              <div data-villa-pane="plan" style="display: none; background: var(--bg-primary); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 20px;">
+                <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 12px;">АРХИТЕКТУРНАЯ СХЕМА УРОВНЕЙ (125 М² + 40 М² ТЕРРАС)</div>
+                <svg viewBox="0 0 560 320" style="width: 100%; height: auto;">
+                  <text x="10" y="20" fill="#d6b37c" font-family="monospace" font-size="11">УРОВЕНЬ 2 (NIGHT ZONE · СПАЛЬНЫЙ ПОКОЙ)</text>
+                  <rect x="10" y="30" width="265" height="75" rx="6" fill="rgba(214,179,124,0.12)" stroke="#d6b37c" />
+                  <text x="22" y="52" fill="#f4f0e8" font-size="12" font-weight="600">Master Bedroom (26 м²)</text>
+                  <text x="22" y="70" fill="#b7c6bf" font-size="10">Циркадный свет · Экранирование ЭМП</text>
+                  <rect x="285" y="30" width="265" height="75" rx="6" fill="rgba(56,201,168,0.12)" stroke="#38c9a8" />
+                  <text x="297" y="52" fill="#f4f0e8" font-size="12" font-weight="600">Ванная SPA &amp; Онсэн (14 м²)</text>
+                  <text x="297" y="70" fill="#b7c6bf" font-size="10">Панорамное окно на скалы · Родниковая купель</text>
+                  <rect x="10" y="112" width="540" height="36" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(214,179,124,0.4)" />
+                  <text x="280" y="134" text-anchor="middle" fill="#ebd2a4" font-size="11">Видовая терраса для медитаций, утренней инсоляции и цигун (20 м²)</text>
+
+                  <text x="10" y="176" fill="#38c9a8" font-family="monospace" font-size="11">УРОВЕНЬ 1 (DAY ZONE · ПРОСТРАНСТВО ЖИЗНИ)</text>
+                  <rect x="10" y="186" width="320" height="80" rx="6" fill="rgba(214,179,124,0.15)" stroke="#d6b37c" />
+                  <text x="22" y="210" fill="#f4f0e8" font-size="12" font-weight="600">Гостиная со вторым светом (38 м²)</text>
+                  <text x="22" y="228" fill="#b7c6bf" font-size="10">Балки из бука · Дровяной камин в каменном пилоне</text>
+                  <text x="22" y="244" fill="#b7c6bf" font-size="10">Радиусное панорамное остекление в пол</text>
+                  <rect x="340" y="186" width="210" height="80" rx="6" fill="rgba(56,201,168,0.1)" stroke="#38c9a8" />
+                  <text x="352" y="210" fill="#f4f0e8" font-size="12" font-weight="600">Фито-кухня и столовая (22 м²)</text>
+                  <text x="352" y="228" fill="#b7c6bf" font-size="10">Зона цельной 0-км кухни</text>
+                  <rect x="10" y="274" width="540" height="36" rx="6" fill="rgba(56,201,168,0.18)" stroke="#38c9a8" />
+                  <text x="280" y="296" text-anchor="middle" fill="#6ee7b7" font-size="11">Нижняя терраса у реки (20 м²) с подогреваемым бассейном и деревянной купелью онсэн</text>
+                </svg>
+              </div>
+            </div>
+
+            <div>
+              <h4 style="margin: 0 0 12px 0; font-size: 1.1rem; color: var(--gold);">Ключевые параметры планировки и инженерии</h4>
+              <ul class="clean-list">
+                <li><strong>Каскадная интеграция в склон:</strong> дома спускаются уступами к руслу Курджипса; эксплуатируемая зелёная кровля каждого нижнего яруса служит приватным садом для верхнего, обеспечивая идеальную теплоизоляцию и скрывая солнечные фотопанели.</li>
+                <li><strong>Уровень 2 (Ночной покой):</strong> Master Bedroom (26 м²) с циркадным освещением и полным экранированием ЭМП; ванная SPA и Онсэн (14 м²) с панорамой на скалы; видовая терраса для утреннего света и цигун (20 м²), защищённая от ветра рельефом.</li>
+                <li><strong>Уровень 1 (Дневная зона):</strong> двусветная гостиная (38 м²) с открытыми балками из кавказского бука, радиусной стеной из закалённого энергоэффективного триплекса и дровяным камином в колонне из известняка; фито-кухня и столовая (22 м²); нижняя терраса у ручья с парящей деревянной купелью онсэн на подогреваемой родниковой воде.</li>
+                <li><strong>Акустический комфорт:</strong> стены из автохтонного бука и мезмайского известняка гасят эхо, оставляя в помещении лишь мягкий естественный белый шум реки.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ТИП 2: VALLEY STUDIO -->
+      <div class="tab-panel" data-tab-panel="valley">
+        <div class="card card-bio">
+          <span class="badge bio">БИОКЛИМАТИЧЕСКИЙ ЛЮКС · 20 ЮНИТОВ (65–80 М², БАЗА 70 М² + 18 М² ПАТИО)</span>
+          <h3 class="card-title" style="margin: 10px 0 18px 0;">Valley Studio — Автономное пространство восстановления и глубокого фокуса</h3>
+
+          <div class="grid grid-2">
+            <div>
+              <ul class="clean-list bio">
+                <li><strong>Sleep Sanctuary (24 м²):</strong> изолированная спальная ниша с полным затемнением Blackout 100%, матрасом из органического латекса и морских водорослей и нулевым уровнем электромагнитных излучений.</li>
+                <li><strong>Focus &amp; Lounge (28 м²):</strong> эргономичная рабочая станция для научной, творческой и интеллектуальной деятельности с панорамным видом на вековой пихтовый лес, живой биокамин и встроенная библиотека.</li>
+                <li><strong>Wellness-блок (18 м²):</strong> встроенная инфракрасная сауна из ароматного кавказского кедра прямо внутри номера и гидромассажная ванна с родниковой водой.</li>
+                <li><strong>Приватное патио (18 м²):</strong> закрытый от посторонних глаз сад камней с выходом прямо на градуированную тропу горного терренкура.</li>
+              </ul>
+            </div>
+
+            <div style="background: var(--bg-primary); border: 1px solid var(--border-bio); border-radius: var(--radius-md); padding: 20px;">
+              <div class="mono bio-text" style="font-size: 0.74rem; margin-bottom: 12px;">СХЕМА OPEN SPACE · VALLEY STUDIO (70 М² + 18 М²)</div>
+              <svg viewBox="0 0 520 260" style="width: 100%; height: auto;">
+                <rect x="10" y="15" width="210" height="145" rx="8" fill="rgba(56,201,168,0.12)" stroke="#38c9a8" />
+                <text x="24" y="42" fill="#f4f0e8" font-size="13" font-weight="600">Sleep Sanctuary (24 м²)</text>
+                <text x="24" y="64" fill="#b7c6bf" font-size="10.5">• Органический латекс и водоросли</text>
+                <text x="24" y="82" fill="#b7c6bf" font-size="10.5">• 100% Blackout + циркадный свет</text>
+                <text x="24" y="100" fill="#b7c6bf" font-size="10.5">• Без Wi-Fi шума (ЭМП-экран)</text>
+
+                <rect x="232" y="15" width="278" height="145" rx="8" fill="rgba(214,179,124,0.12)" stroke="#d6b37c" />
+                <text x="246" y="42" fill="#f4f0e8" font-size="13" font-weight="600">Focus &amp; Lounge (28 м²)</text>
+                <text x="246" y="64" fill="#b7c6bf" font-size="10.5">• Рабочая станция на пихтовый лес</text>
+                <text x="246" y="82" fill="#b7c6bf" font-size="10.5">• Биокамин и библиотека резидента</text>
+                <text x="246" y="100" fill="#b7c6bf" font-size="10.5">• Вентиляция свежим горным воздухом</text>
+
+                <rect x="10" y="172" width="210" height="75" rx="8" fill="rgba(214,179,124,0.18)" stroke="#ebd2a4" />
+                <text x="24" y="198" fill="#ebd2a4" font-size="12" font-weight="600">Wellness-блок (18 м²)</text>
+                <text x="24" y="218" fill="#f4f0e8" font-size="10.5">Кедровая ИК-сауна + гидромассаж</text>
+
+                <rect x="232" y="172" width="278" height="75" rx="8" fill="rgba(56,201,168,0.18)" stroke="#6ee7b7" />
+                <text x="246" y="198" fill="#6ee7b7" font-size="12" font-weight="600">Приватное патио (18 м²)</text>
+                <text x="246" y="218" fill="#f4f0e8" font-size="10.5">Закрытый сад камней → выход на терренкур</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ТИП 3: SKY CAPSULE -->
+      <div class="tab-panel" data-tab-panel="sky">
+        <div class="card card-gold">
+          <span class="badge gold">РЕТРИТ-МОДУЛЬ НАД УЩЕЛЬЕМ · 6 ЮНИТОВ (90–110 М², БАЗА 100 М²)</span>
+          <h3 class="card-title" style="margin: 10px 0 18px 0;">Sky Capsule — Парящая мостовая капсула над каньоном реки Курджипс</h3>
+
+          <div class="grid grid-2">
+            <div>
+              <ul class="clean-list">
+                <li><strong>Сверхлёгкий инженерный конструктив:</strong> подвесной модуль на предварительно напряжённых стальных вантах над сужением ущелья. Каркас выполнен из авиационного алюминия, анодированного титана и клееного бруса.</li>
+                <li><strong>Термохромное смарт-стекло и обзор 360°:</strong> круговая панорама на водопады, горные пихты и чистое звёздное небо без светового загрязнения, с мгновенной регулировкой прозрачности от полной открытости до приватного затемнения.</li>
+                <li><strong>Стеклянная вставка в полу гостиной:</strong> прямой вид на бурный бирюзовый поток реки Курджипс прямо под ногами.</li>
+                <li><strong>Прямая ионотерапия по эффекту Ленарда:</strong> через регулируемые климатические жалюзи и прямой воздуховод внутрь капсулы подаётся чистый воздух из зоны брызг водопада, насыщенный отрицательными аэроионами. Акустика падающей воды полностью отключает навязчивые городские мысли.</li>
+              </ul>
+            </div>
+
+            <div style="background: var(--bg-primary); border: 1px solid var(--border-strong); border-radius: var(--radius-md); padding: 20px;">
+              <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 12px;">КОНСТРУКТИВ ПОДВЕСА НАД КАНЬОНОМ · SKY CAPSULE (100 М²)</div>
+              <svg viewBox="0 0 520 260" style="width: 100%; height: auto;">
+                <path d="M 0,40 L 110,45 L 145,235 L 0,235 Z" fill="#122621" stroke="#38c9a8" />
+                <path d="M 520,40 L 410,45 L 375,235 L 520,235 Z" fill="#122621" stroke="#38c9a8" />
+                <rect x="145" y="218" width="230" height="22" fill="#22b8cf" opacity="0.65" />
+                <text x="260" y="233" text-anchor="middle" fill="#faf7f0" font-family="monospace" font-size="11">Каньон и водопады р. Курджипс</text>
+                <!-- Suspension cables -->
+                <line x1="70" y1="45" x2="50" y2="15" stroke="#d6b37c" stroke-width="3" />
+                <line x1="450" y1="45" x2="470" y2="15" stroke="#d6b37c" stroke-width="3" />
+                <line x1="50" y1="15" x2="180" y2="90" stroke="#ebd2a4" stroke-width="1.5" />
+                <line x1="470" y1="15" x2="340" y2="90" stroke="#ebd2a4" stroke-width="1.5" />
+                <line x1="75" y1="88" x2="445" y2="88" stroke="#d6b37c" stroke-width="2" />
+                <!-- Capsule body -->
+                <rect x="175" y="75" width="170" height="58" rx="16" fill="rgba(214,179,124,0.22)" stroke="#ebd2a4" stroke-width="2" />
+                <text x="260" y="99" text-anchor="middle" fill="#faf7f0" font-size="13" font-weight="700">SKY CAPSULE · 100 м²</text>
+                <text x="260" y="117" text-anchor="middle" fill="#ebd2a4" font-size="10">Смарт-стекло 360° + стеклянный пол</text>
+                <!-- Aeroions rising -->
+                <path d="M 210,205 C 215,180 205,165 215,142" stroke="#6ee7b7" stroke-dasharray="3 3" fill="none" />
+                <path d="M 260,205 C 265,180 255,165 265,142" stroke="#6ee7b7" stroke-dasharray="3 3" fill="none" />
+                <path d="M 310,205 C 315,180 305,165 315,142" stroke="#6ee7b7" stroke-dasharray="3 3" fill="none" />
+                <text x="260" y="182" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="10">Приток аэроионов Ленарда</text>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 5: СКАЛЬНЫЙ НАУЧНО-КЛИНИЧЕСКИЙ И ВЕЛНЕС-КОМПЛЕКС -->
+  <section id="wellness" class="section section-alt">
+    <div class="container" data-tab-group="wellness">
+      <div class="section-header">
+        <span class="eyebrow bio">04 · СКАЛЬНЫЙ НАУЧНО-ВЕЛНЕС КОМПЛЕКС НА УТЁСЕ</span>
+        <h2 class="section-title">Трёхуровневый центр биохакинга и восстановления над пропастью Курджипса</h2>
+        <p class="section-lead">
+          Консольное здание комплекса закреплено 15-метровыми грунтовыми анкерами в монолите верхнеюрского известняка на отметке 730–770 м и повторяет эстетику Орлиной полки. Пространство организовано по трём вертикальным уровням.
+        </p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn bio active" type="button" data-tab-target="level-top">Верхний уровень · Mind &amp; Body Recovery</button>
+        <button class="tab-btn bio" type="button" data-tab-target="level-mid">Средний уровень · Longevity &amp; Biohacking Clinic</button>
+        <button class="tab-btn bio" type="button" data-tab-target="level-low">Нижний уровень · Термальный СПА-каньон</button>
+      </div>
+
+      <div class="tab-panel active" data-tab-panel="level-top">
+        <div class="card card-bio">
+          <span class="badge bio">УРОВЕНЬ 3 · ПРОСТРАНСТВО ВОДЫ, ВОЗДУХА И СОЗНАНИЯ</span>
+          <h3 class="card-title" style="margin: 10px 0 16px 0;">Верхний уровень: «Mind &amp; Body Recovery»</h3>
+          <div class="grid grid-2">
+            <div>
+              <h4 style="color: var(--gold); margin: 0 0 8px 0;">Консольный панорамный инфинити-бассейн</h4>
+              <p style="color: var(--text-secondary); margin: 0;">
+                Вылет чаши бассейна нависает прямо над ущельем Курджипса. Бассейн наполняется чистой структурированной родниковой водой с круглогодичным подогревом от геотермальных тепловых насосов и рекуперации тепла малой ГЭС.
+              </p>
+            </div>
+            <div>
+              <h4 style="color: var(--gold); margin: 0 0 8px 0;">Залы нейромедитации, йоги и звукотерапии</h4>
+              <p style="color: var(--text-secondary); margin: 0;">
+                Круговая панорама гор на 270° для утренней и вечерней йоги, акустических звуковых ванн и контролируемых дыхательных практик (пранаяма, холодово-дыхательные протоколы по методу Вима Хофа).
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="level-mid">
+        <div class="card card-bio">
+          <span class="badge bio">УРОВЕНЬ 2 · ДОКАЗАТЕЛЬНАЯ ПРЕВЕНТИВНАЯ МЕДИЦИНА</span>
+          <h3 class="card-title" style="margin: 10px 0 16px 0;">Средний уровень: «Longevity &amp; Biohacking Clinic»</h3>
+          <div class="grid grid-2">
+            <ul class="clean-list bio">
+              <li><strong>Лаборатория эпигенетики и предиктивной медицины:</strong> локальный диагностический хаб для регулярного скрининга биологического возраста (часы Хорвата, теломеры), метаболического статуса, гормонов и нейромедиаторов.</li>
+              <li><strong>Интервальная гипокси-гиперокситерапия (IHHT / Cellgym):</strong> аппаратная тренировка митохондрий чередованием газовых режимов для селективной митофагии.</li>
+            </ul>
+            <ul class="clean-list bio">
+              <li><strong>Гипербарический блок (HBOT):</strong> барокамеры интервальной гипероксигенации для ускоренного восстановления тканей, ангиогенеза и нейропластичности.</li>
+              <li><strong>Криомодули (−110 °C) и инфузионная терапия:</strong> криосауны для стимуляции эндорфинов, бурого жира и снятия микровоспалений, плюс персонализированные инфузии с предшественниками NAD+, пептидами и антиоксидантами.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="level-low">
+        <div class="card card-bio">
+          <span class="badge bio">УРОВЕНЬ 1 · ТЕПЛОВОЕ И ХОЛОДОВОЕ ПЕРЕПРОГРАММИРОВАНИЕ</span>
+          <h3 class="card-title" style="margin: 10px 0 16px 0;">Нижний уровень: «Термальный СПА-каньон»</h3>
+          <div class="grid grid-3">
+            <div>
+              <h4 style="color: var(--gold); margin: 0 0 8px 0;">Альпийские фитопарные</h4>
+              <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">
+                Кедровые парные, насыщенные эфирными маслами и фитонцидами местных мезмайских эндемиков: альпийского разнотравья, кавказской пихты, можжевельника и горной сосны.
+              </p>
+            </div>
+            <div>
+              <h4 style="color: var(--gold); margin: 0 0 8px 0;">Контрастные протоколы</h4>
+              <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">
+                Спроектированная система сосудистой гимнастики: чередование горячих термальных родниковых купелей с ледяными чашами, питаемыми естественным горным стоком водопадов.
+              </p>
+            </div>
+            <div>
+              <h4 style="color: var(--gold); margin: 0 0 8px 0;">Флоатинг-капсулы</h4>
+              <p style="font-size: 0.92rem; color: var(--text-secondary); margin: 0;">
+                Ванны высокой плотности с магниевой солью Эпсома, создающие эффект нулевой гравитации для полной разгрузки позвоночника, суставов и центральной нервной системы.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 6: НАУЧНО-МЕДИЦИНСКИЙ ПРОТОКОЛ БИОМАРКЕРОВ -->
+  <section id="biomarkers" class="section">
+    <div class="container" data-tab-group="biomarkers">
+      <div class="section-header">
+        <span class="eyebrow">05 · ДОКАЗАТЕЛЬНАЯ ГЕРОНТОЛОГИЯ И БИОМАРКЕРЫ</span>
+        <h2 class="section-title">Диагностическая панель «Биологический возраст»: измеримое замедление темпов старения</h2>
+        <p class="section-lead">
+          Каждый резидент проходит полный срез биомаркеров на входе в проект (<strong>Baseline</strong>), через <strong>3 месяца (90 дней)</strong>, <strong>6 месяцев</strong> и далее <strong>ежегодно</strong> — в сочетании с деликатным ночным трекингом сна, HRV и гликемии.
+        </p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" type="button" data-tab-target="epi">А. Эпигенетика и молекулы</button>
+        <button class="tab-btn" type="button" data-tab-target="inflam">Б. Системное воспаление (Inflammaging)</button>
+        <button class="tab-btn" type="button" data-tab-target="cardio">В. Сердце, сосуды и дыхание</button>
+        <button class="tab-btn" type="button" data-tab-target="metab">Г. Метаболизм и гормоны</button>
+      </div>
+
+      <div class="tab-panel active" data-tab-panel="epi">
+        <div class="card card-gold">
+          <h3 class="card-title">Эпигенетические часы, длина теломер и клеточная энергетика</h3>
+          <div class="grid grid-3">
+            <div>
+              <div class="mono gold-text" style="font-size: 0.75rem;">DNA METHYLATION CLOCKS</div>
+              <h4 style="margin: 6px 0;">DunedinPACE, GrimAge, Horvath Clock</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Оценка мгновенной скорости старения (<em>Pace of Aging</em>) и биологического возраста тканей относительно паспортного.</p>
+            </div>
+            <div>
+              <div class="mono gold-text" style="font-size: 0.75rem;">РЕЗЕРВ КЛЕТОЧНОГО ДЕЛЕНИЯ</div>
+              <h4 style="margin: 6px 0;">Длина теломер лейкоцитов</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Точное измерение средней длины теломер и доли критически коротких теломер методами qPCR и Flow-FISH.</p>
+            </div>
+            <div>
+              <div class="mono gold-text" style="font-size: 0.75rem;">МЕТАБОЛОМ И ПРОТЕОМ</div>
+              <h4 style="margin: 6px 0;">NAD+/NADH и сиртуины SIRT1, SIRT3</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Спектрометрия ключевых метаболитов клеточной репарации ДНК и активности сиртуиновых путей долголетия.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="inflam">
+        <div class="card card-gold">
+          <h3 class="card-title">Подавление фонового воспаления (Inflammaging)</h3>
+          <div class="grid grid-3">
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЦЕЛЬ: &lt; 0.5 мг/л</div>
+              <h4 style="margin: 6px 0;">Высокочувствительный СРБ (hs-CRP)</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Ключевой интегральный маркер скрытого сосудистого и системного воспаления.</p>
+            </div>
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЦИТОКИНОВЫЙ ПРОФИЛЬ</div>
+              <h4 style="margin: 6px 0;">ИЛ-6, ФНО-альфа, ИЛ-1β</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Фиксация снижения провоспалительных цитокинов под действием горного воздуха, отсутствия PM2.5 и чистого рациона.</p>
+            </div>
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЦЕЛЬ: 1:3 – 1:4</div>
+              <h4 style="margin: 6px 0;">Индекс Омега-3 / Омега-6</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Оценка баланса жирных кислот в мембранах эритроцитов для подавления воспалительного каскада.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="cardio">
+        <div class="card card-gold">
+          <h3 class="card-title">Сердечно-сосудистая система, ВНС и аэробная ёмкость</h3>
+          <div class="grid grid-3">
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЕЖЕДНЕВНЫЙ ТРЕКИНГ ЦНС</div>
+              <h4 style="margin: 6px 0;">Вариабельность ритма сердца (HRV / RMSSD)</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Непрерывный пассивный ночной контроль парасимпатического тонуса блуждающего нерва и стрессоустойчивости.</p>
+            </div>
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЭНДОТЕЛИАЛЬНЫЙ ВОЗРАСТ</div>
+              <h4 style="margin: 6px 0;">Жёсткость сосудов (PWV)</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Измерение скорости распространения пульсовой волны для оценки эластичности артериальной стенки.</p>
+            </div>
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">МАКСИМУМ НА ВЫСОТЕ 750 М</div>
+              <h4 style="margin: 6px 0;">VO₂ max</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Функциональное тестирование максимального потребления кислорода — сильнейшего предиктора продолжительности жизни.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="metab">
+        <div class="card card-gold">
+          <h3 class="card-title">Метаболическая гибкость, липиды и эндокринный профиль</h3>
+          <div class="grid grid-3">
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЦЕЛЬ HOMA-IR: &lt; 1.0</div>
+              <h4 style="margin: 6px 0;">Гликемический контроль (CGM)</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Непрерывный мониторинг глюкозы, инсулин натощак и расчёт индекса чувствительности тканей к инсулину HOMA-IR.</p>
+            </div>
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">ЛИПИДОГРАММА АПОПРОТЕИНОВ</div>
+              <h4 style="margin: 6px 0;">АпоВ, ЛП(а), ТГ / ЛПВП</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Точная стратификация атерогенного риска по концентрации аполипопротеина B и липопротеина (а).</p>
+            </div>
+            <div>
+              <div class="mono bio-text" style="font-size: 0.75rem;">НЕЙРОЭНДОКРИНОЛОГИЯ</div>
+              <h4 style="margin: 6px 0;">Кортизол (4 точки), ДГЭА-С, ЩЖ</h4>
+              <p style="font-size: 0.9rem; color: var(--text-secondary); margin: 0;">Суточный профиль кортизола в слюне из 4 точек, ДГЭА-С, свободный тестостерон/эстрадиол и полная панель щитовидной железы.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ГРАФИК ТРАЕКТОРИИ И ТЕРАПЕВТИЧЕСКИЕ ИНТЕРВЕНЦИИ -->
+      <div class="grid grid-2" style="margin-top: 28px;">
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.74rem; margin-bottom: 10px;">ЦЕЛЕВАЯ ТРАЕКТОРИЯ БИОЛОГИЧЕСКОГО ВОЗРАСТА (24 МЕСЯЦА)</div>
+          <svg viewBox="0 0 540 240" style="width: 100%; height: auto;">
+            <line x1="45" y1="25" x2="45" y2="195" stroke="rgba(255,255,255,0.2)" />
+            <line x1="45" y1="195" x2="515" y2="195" stroke="rgba(255,255,255,0.2)" />
+            <line x1="45" y1="115" x2="515" y2="115" stroke="rgba(255,255,255,0.1)" stroke-dasharray="4 4" />
+            <text x="10" y="119" fill="#7f948c" font-family="monospace" font-size="10">0 лет</text>
+            <text x="10" y="45" fill="#f87171" font-family="monospace" font-size="10">+3 г.</text>
+            <text x="10" y="180" fill="#6ee7b7" font-family="monospace" font-size="10">-8 л.</text>
+            <!-- City stress trajectory -->
+            <path d="M 65,115 L 170,98 L 280,82 L 390,65 L 495,46" fill="none" stroke="#f87171" stroke-width="2.5" stroke-dasharray="5 5" />
+            <text x="495" y="38" text-anchor="end" fill="#f87171" font-size="10">Мегаполис: ускоренное старение</text>
+            <!-- Mezmay Longevity trajectory -->
+            <path d="M 65,115 C 150,126 240,145 340,162 C 410,172 460,176 495,180" fill="none" stroke="#38c9a8" stroke-width="3.5" />
+            <circle cx="65" cy="115" r="4" fill="#d6b37c" />
+            <circle cx="170" cy="130" r="4" fill="#38c9a8" />
+            <circle cx="280" cy="150" r="4" fill="#38c9a8" />
+            <circle cx="390" cy="168" r="4" fill="#38c9a8" />
+            <circle cx="495" cy="180" r="5" fill="#6ee7b7" />
+            <text x="495" y="166" text-anchor="end" fill="#6ee7b7" font-size="11" font-weight="600">«Долголетие» 750 м: откат −5…−10 лет</text>
+            <!-- X axis -->
+            <text x="65" y="216" text-anchor="middle" fill="#b7c6bf" font-family="monospace" font-size="10">Вход</text>
+            <text x="170" y="216" text-anchor="middle" fill="#b7c6bf" font-family="monospace" font-size="10">3 мес</text>
+            <text x="280" y="216" text-anchor="middle" fill="#b7c6bf" font-family="monospace" font-size="10">6 мес</text>
+            <text x="390" y="216" text-anchor="middle" fill="#b7c6bf" font-family="monospace" font-size="10">12 мес</text>
+            <text x="495" y="216" text-anchor="middle" fill="#b7c6bf" font-family="monospace" font-size="10">24 мес</text>
+          </svg>
+        </div>
+
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 10px;">ТЕРАПЕВТИЧЕСКИЕ ИНТЕРВЕНЦИИ И КОРРЕКЦИЯ</div>
+          <ul class="clean-list">
+            <li><strong>IHHT / Cellgym:</strong> 15 сеансов каждые 6 месяцев (чередование 10–14% и 32–36% O₂) — уничтожение старых дефектных митохондрий и запуск митофагии.</li>
+            <li><strong>Криомодули (−110 °C) и термы:</strong> активация белков холодового шока <em>RBM3</em>, термогенного бурого жира и нейрогенеза.</li>
+            <li><strong>Персонализированная нутрицевтика:</strong> точечная компенсация дефицитов — предшественники NAD+ (<strong>NMN / NR</strong>), <strong>спермидин</strong>, <strong>уролитин А</strong>, <strong>ресвератрол</strong>, магния глицинат и L-треонат.</li>
+            <li><strong>Скальная гидротерапия:</strong> регулярное потребление реликтовой воды с отрицательным ОВП и оптимальным минеральным балансом для снижения окислительного стресса.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 7: ЦИРКАДНЫЙ ПРОТОКОЛ ДНЯ, ПИТАНИЕ И ИКИГАЙ -->
+  <section id="circadian" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow bio">06 · ЦИРКАДНЫЙ РАСПОРЯДОК И ПРОТОКОЛ ПИТАНИЯ</span>
+        <h2 class="section-title">Живой суточный ритм резидента: от солнечного пробуждения в 06:30 до регенерации во сне в 22:00</h2>
+        <p class="section-lead">
+          Нажмите на любой временной интервал, чтобы изучить световую температуру, гормональную фазу и биологическое действие каждого часа жизни в Мезмае.
+        </p>
+      </div>
+
+      <!-- ИНТЕРАКТИВНЫЙ 24-ЧАСОВОЙ ТАЙМЛАЙН -->
+      <div class="timeline-grid">
+        <button class="time-pill active" type="button"><div class="t-hour">06:30</div><div class="t-name">Восход и вода</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">07:30</div><div class="t-name">Терренкур</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">09:00</div><div class="t-name">Бранч 16/8</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">10:00</div><div class="t-name">Икигай</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">13:30</div><div class="t-name">Биохакинг</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">15:00</div><div class="t-name">Сообщество</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">17:30</div><div class="t-name">Ужин 80%</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">19:00</div><div class="t-name">Термы</div></button>
+        <button class="time-pill" type="button"><div class="t-hour">22:00</div><div class="t-name">Сон 18 °C</div></button>
+      </div>
+
+      <div class="card card-gold" style="margin-bottom: 36px;">
+        <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between; margin-bottom: 12px;">
+          <span id="circTime" class="badge gold">06:30 – 07:30</span>
+          <span id="circKelvin" class="badge bio">Естественный рассвет · 5500K–6500K</span>
+        </div>
+        <h3 id="circTitle" class="card-title">Солнечное пробуждение, живая вода и утренняя инсоляция</h3>
+        <p id="circDetail" style="color: var(--text-secondary); margin: 0 0 14px 0; font-size: 1.02rem;"></p>
+        <div style="padding-top: 12px; border-top: 1px solid var(--border-subtle); font-size: 0.9rem;">
+          <strong class="bio-text">Физиологический эффект:</strong> <span id="circBiology" style="color: var(--text-primary);"></span>
+        </div>
+      </div>
+
+      <!-- ПРОТОКОЛ ПИТАНИЯ "ГОРНАЯ ЗОНА ДОЛГОЛЕТИЯ 0-КМ" -->
+      <div class="grid grid-2">
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 8px;">ПРОТОКОЛ ПИТАНИЯ «ГОРНАЯ ЗОНА ДОЛГОЛЕТИЯ 0-КМ»</div>
+          <h3 class="card-title">Интервальное окно 16/8 и правило Окинавы «Хара Хачи Бу»</h3>
+          <ul class="clean-list">
+            <li><strong>80–85% Растительный базис:</strong> дикоросы, лесные и горные ягоды (черника, брусника, облепиха), листовая зелень, цельные злаки и ферментированные продукты для разнообразия микробиома.</li>
+            <li><strong>15–20% Чистый белок и жиры:</strong> дикая речная горная форель, локальные козьи и овечьи сыры свободного выпаса, орехи, семена и бобовые.</li>
+            <li><strong>Водный стандарт:</strong> некипячёная структурированная ледниково-карстовая вода слабой минерализации из природных источников прямо на территории.</li>
+            <li><strong>Абсолютные исключения:</strong> полное табу на рафинированный сахар, ультрапереработанные промышленные продукты, гидрогенизированные масла и синтетические добавки.</li>
+          </ul>
+        </div>
+
+        <div class="card card-bio">
+          <div class="mono bio-text" style="font-size: 0.74rem; margin-bottom: 8px;">ПЕРМАКУЛЬТУРА И ИНТЕЛЛЕКТУАЛЬНЫЙ ДОСУГ</div>
+          <h3 class="card-title">Аптекарские огороды и социальный капитал</h3>
+          <p style="color: var(--text-secondary); margin: 0 0 14px 0;">
+            На верхнем солнечном плато (сектор 4, высота 750–800 м) развернуты купольные оранжереи, пермакультурные террасы и аптекарские огороды с эндемиками (чабрец, душица, мята, шиповник).
+          </p>
+          <p style="color: var(--text-secondary); margin: 0;">
+            Уставшие от мегаполиса учёные, врачи, инженеры и предприниматели объединяются в общественных чайных павильонах, ремесленных мастерских и открытом амфитеатре для менторства и совместных созидательных проектов — реализуя главный фактор долгожителей мира: <strong>Икигай</strong>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 8: ИНЖЕНЕРНАЯ АВТОНОМИЯ И РАСЧЁТ МИКРО-ГЭС КУРДЖИПСА -->
+  <section id="hydro" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">07 · ЭНЕРГЕТИЧЕСКАЯ АВТОНОМИЯ (100% NET-ZERO)</span>
+        <h2 class="section-title">Инженерно-гидравлический расчёт бесплотинной деривационной микро-ГЭС на реке Курджипс</h2>
+        <p class="section-lead">
+          Станция работает без строительства плотины и затопления поймы. Через донный водозабор с автоматической рыбозащитной решёткой отбирается не более 20–25% минимального меженного стока, а естественный 18.5-метровый перепад каньона превращает течение горной реки в круглосуточное чистое электричество.
+        </p>
+      </div>
+
+      <div class="grid grid-2" style="margin-bottom: 32px; align-items: stretch;">
+        <div class="media-frame" data-lightbox data-title="Деривационная микро-ГЭС на реке Курджипс" data-desc="Компактная станция из тёмного дерева и сланца с отводным каналом у водопадов без перекрытия русла реки и ущерба ихтиофауне.">
+          <img src="assets/mezmay/micro_hydro.jpg" alt="Деривационная микро-ГЭС на реке Курджипс" style="min-height: 360px;" />
+          <div class="media-caption">Архитектурный облик деривационной микро-ГЭС у водопадов Курджипса: 2 модульные турбины по 100 кВт, скрытый 420-метровый стеклопластиковый водовод.</div>
+        </div>
+
+        <!-- ИНТЕРАКТИВНЫЙ ГИДРАВЛИЧЕСКИЙ КАЛЬКУЛЯТОР -->
+        <div class="card card-bio">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 14px;">
+            <span class="badge bio">СИМУЛЯТОР МОЩНОСТИ МИКРО-ГЭС</span>
+            <div style="display: flex; gap: 6px;">
+              <button class="tab-btn bio" style="padding: 5px 10px; font-size: 0.74rem;" type="button" data-hydro-preset data-q="0.80" data-h="18.5">Засушливая межень (расчётная база)</button>
+              <button class="tab-btn bio" style="padding: 5px 10px; font-size: 0.74rem;" type="button" data-hydro-preset data-q="1.30" data-h="18.5">Средний сток / паводок</button>
+            </div>
+          </div>
+
+          <div class="formula-box" style="margin-bottom: 18px;">
+            <div style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 6px;">P = η · ρ · g · Q · H (где η = 0.85, ρ = 1000 кг/м³, g = 9.81 м/с²)</div>
+            <div id="hydroFormulaEcho" style="font-size: 1.05rem; font-weight: 700; color: var(--bio-bright);">P = 0.85 × 1000 × 9.81 × 0.80 × 18.5 = 123.4 кВт</div>
+          </div>
+
+          <div style="margin-bottom: 16px;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px;">
+              <span>Расход воды через турбины (<em>Q</em><sub>турб</sub>, река: 1.2–5.0 м³/с)</span>
+              <strong id="hydroFlowVal" class="mono bio-text">0.80 м³/с</strong>
+            </div>
+            <input id="hydroFlowSlider" class="range-slider" type="range" min="0.60" max="1.35" step="0.05" value="0.80" />
+          </div>
+
+          <div style="margin-bottom: 20px;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px;">
+              <span>Рабочий напор на трассе деривации 420 м (<em>H</em>)</span>
+              <strong id="hydroHeadVal" class="mono bio-text">18.5 м</strong>
+            </div>
+            <input id="hydroHeadSlider" class="range-slider" type="range" min="15.0" max="21.0" step="0.5" value="18.5" />
+          </div>
+
+          <div style="background: var(--bg-primary); padding: 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+            <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 8px;">
+              <span class="mono muted-text" style="font-size: 0.75rem;">ТЕКУЩАЯ ГЕНЕРАЦИЯ ГЭС:</span>
+              <strong id="hydroPowerOut" class="mono gold-text" style="font-size: 1.35rem;">123.4 кВт</strong>
+            </div>
+            <div class="bar-track" style="margin-bottom: 10px;">
+              <div id="hydroBarFill" class="bar-fill" style="width: 56%;"></div>
+            </div>
+            <div id="hydroCoverage" style="font-size: 0.86rem; color: var(--text-secondary);"></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ТАБЛИЦА ЭНЕРГЕТИЧЕСКОГО БАЛАНСА И РЕЗЕРВИРОВАНИЕ -->
+      <div class="table-wrap" style="margin-bottom: 24px;">
+        <table>
+          <thead>
+            <tr>
+              <th>Потребитель первой очереди (50–100 чел.)</th>
+              <th>Средняя нагрузка</th>
+              <th>Пиковая нагрузка</th>
+              <th>Инженерное оснащение и примечания</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>40 жилых модулей</strong></td>
+              <td class="mono">60 кВт</td>
+              <td class="mono">90 кВт</td>
+              <td>Энергоэффективные тепловые насосы, циркадное LED-освещение, приточная вентиляция</td>
+            </tr>
+            <tr>
+              <td><strong>Скальный научно-велнес центр и клиника</strong></td>
+              <td class="mono">40 кВт</td>
+              <td class="mono">70 кВт</td>
+              <td>Насосы и подогрев инфинити-бассейна, барокамеры HBOT, криомодули (−110 °C), IHHT</td>
+            </tr>
+            <tr>
+              <td><strong>Инфраструктура, очистные и уличное освещение</strong></td>
+              <td class="mono">15 кВт</td>
+              <td class="mono">30 кВт</td>
+              <td>Биологические очистные сооружения замкнутого цикла, лабораторный блок, мягкий ночной свет</td>
+            </tr>
+            <tr>
+              <td><strong>Зарядная сеть электромобилей и электрокаров</strong></td>
+              <td class="mono">10 кВт</td>
+              <td class="mono">30 кВт</td>
+              <td>Интеллектуальный ночной заряд сервисного транспорта и машин на периметральном паркинге</td>
+            </tr>
+            <tr>
+              <td><strong>ИТОГО ПОТРЕБЛЕНИЕ КЛАСТЕРА</strong></td>
+              <td class="mono bio-text"><strong>125 кВт</strong></td>
+              <td class="mono gold-text"><strong>220 кВт</strong></td>
+              <td><strong>База 125 кВт на 100% закрывается рекой; пик 220 кВт покрывается BESS + солнечными панелями</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">БУФЕРИЗАЦИЯ ПИКОВ</div>
+          <h4 style="margin: 6px 0;">BESS 500 кВт·ч + 100 кВт Солнце + Ветропарк</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">Литий-железо-фосфатные накопители (LiFePO4) ёмкостью 500 кВт·ч, 100 кВт крышных солнечных фотопанелей и малошумные ветрогенераторы на хребтах.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">ТЕПЛОСНАБЖЕНИЕ</div>
+          <h4 style="margin: 6px 0;">Геотермальные насосы и рекуперация ГЭС</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">Тепловые насосы «вода-вода» работают в связке с теплообменниками от охлаждения силовых трансформаторов и генераторов микро-ГЭС.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.72rem;">ВОДНЫЙ КОНТУР</div>
+          <h4 style="margin: 6px 0;">Гравитационный скальный каптаж</h4>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">Подача чистой родниковой воды самотёком с перепадом высот без энергозатратных насосов и без сброса неочищенных стоков в Курджипс.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 9: БЕЗДОЛГОВАЯ ЭКОНОМИКА, TERM SHEET И ПРОГРАММА ЧЛЕНСТВА -->
+  <section id="economics" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">08 · БЕЗДОЛГОВАЯ ЭКОНОМИКА (NO DEBT / DIRECT EQUITY)</span>
+        <h2 class="section-title">$0 банковских кредитов: закрытый синдикат 12 сооснователей и модель пожизненного членства</h2>
+        <p class="section-lead">
+          Мы принципиально отказались от банковских займов и переплат под 20–30% годовых, сжигающих капитал на обслуживание долга. 100% капитальных затрат покрываются закрытым пулом из <strong>12 сооснователей-партнёров</strong> (либо с опцией поэтапного бутстрэппинга без риска дефолта), где каждый рубль и доллар идут напрямую в землю, гидростанцию, биотехнологии и архитектуру.
+        </p>
+      </div>
+
+      <!-- СРАВНИТЕЛЬНЫЙ КАЛЬКУЛЯТОР КРЕДИТА И БЕЗДОЛГОВОЙ МОДЕЛИ -->
+      <div class="grid grid-2" style="margin-bottom: 32px;">
+        <div class="card card-gold">
+          <span class="badge gold">СРАВНЕНИЕ: ПРЯМОЙ СИНДИКАТ VS БАНКОВСКИЙ КРЕДИТ</span>
+          <h3 class="card-title" style="margin: 12px 0;">Сколько средств экономит отказ от банковского плеча</h3>
+          <div style="margin-bottom: 16px;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.88rem; margin-bottom: 6px;">
+              <span>Ипотечно-кредитная ставка в банках (за 7 лет на $21.6M):</span>
+              <strong id="bankRateVal" class="mono gold-text">25% годовых</strong>
+            </div>
+            <input id="bankRateSlider" class="range-slider gold" type="range" min="15" max="32" step="1" value="25" />
+          </div>
+          <div style="display: grid; gap: 10px; font-size: 0.92rem;">
+            <div style="background: var(--bg-primary); padding: 12px 16px; border-radius: var(--radius-sm); border: 1px solid rgba(248,113,113,0.3);">
+              <span class="muted-text">Итоговая выплата при банковском кредите:</span><br />
+              <strong id="bankTotalOut" class="mono" style="color: var(--danger);"></strong>
+            </div>
+            <div style="background: var(--bg-primary); padding: 12px 16px; border-radius: var(--radius-sm); border: 1px solid var(--border-bio);">
+              <span class="muted-text">Экономия нашей модели Direct Equity ($0 кредитов):</span><br />
+              <strong id="bankSavingsOut" class="mono bio-text"></strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- СМЕТА CAPEX -->
+        <div class="card">
+          <span class="badge">СТРУКТУРА КАПИТАЛЬНЫХ ЗАТРАТ (CAPEX ПЕРВОЙ ОЧЕРЕДИ ~$22.0M)</span>
+          <h3 class="card-title" style="margin: 12px 0;">Прозрачное распределение пула в реальные активы</h3>
+          <ul class="clean-list">
+            <li><strong>Энергетическая и инженерная автономия — ~$4.5M:</strong> деривационная микро-ГЭС на водопадах, накопитель BESS 500 кВт·ч, бурение и каптаж родников, закрытые очистные, подземные сети.</li>
+            <li><strong>Дорожная инфраструктура и логистика — ~$3.2M:</strong> пробивка скрытого скального тоннеля, эстакадный серпантин, периметральный паркинг и площадка санавиации.</li>
+            <li><strong>Строительство жилого фонда (40 юнитов) — ~$8.0M:</strong> 14 <em>Cascade Villas</em>, 20 <em>Valley Studios</em> и 6 подвесных <em>Sky Capsules</em> из биофильных материалов.</li>
+            <li><strong>Скальный научно-велнес центр — ~$4.8M:</strong> консольный инфинити-бассейн, термы, лаборатория эпигенетики и биомаркеров, криосауны (−110 °C), HBOT и IHHT.</li>
+            <li><strong>Агрокомплекс и благоустройство — ~$1.5M:</strong> геодезические теплицы, пермакультурные террасы, аптекарские огороды и сеть терренкуров.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- TERM SHEET СООСНОВАТЕЛЯ -->
+      <div class="card card-bio" style="margin-bottom: 32px;">
+        <span class="badge bio">ИНВЕСТИЦИОННЫЙ TERM SHEET СИНДИКАТА (12 МЕСТ · $1.8M / ПАРТНЁР · ОБЩИЙ ПУЛ $21.6M)</span>
+        <h3 class="card-title" style="margin: 10px 0 18px 0;">Условия вхождения, график 3 траншей и пожизненные привилегии сооснователя</h3>
+        <div class="grid grid-2">
+          <ul class="clean-list bio">
+            <li><strong>График внесения пая ($1 800 000):</strong> 3 транша под реальные этапы — <strong>40%</strong> при входе (5% эскроу-депозит при Soft Commitment + 35% первый транш на землю и изыскания), <strong>35%</strong> по готовности микро-ГЭС, <strong>25%</strong> при сдаче готовой виллы.</li>
+            <li><strong>Пожизненная Cascade Villa с правом наследования:</strong> бессрочное и безвозмездное право пользования флагманской виллой (125 м² + 40 м² терраса) с передачей по прямому наследству членам семьи без согласия собрания.</li>
+            <li><strong>Доля в неделимом фонде:</strong> каждый сооснователь владеет <strong>1/12 (8.33%) голосов</strong> и долей в инфраструктуре (земля, ГЭС, велнес-центр, сети).</li>
+          </ul>
+          <ul class="clean-list bio">
+            <li><strong>Освобождение от коммунальных платежей:</strong> 100% бесплатное обеспечение электричеством ГЭС, родниковой водой и базовым обслуживанием территории.</li>
+            <li><strong>Пожизненный медицинский All-Inclusive:</strong> бесплатное участие сооснователя и супруга/супруги в ежеквартальном мониторинге биомаркеров, курсах IHHT, крио, барокамерах и диете 0-км.</li>
+            <li><strong>Валютные дивиденды:</strong> распределение <strong>70% чистой операционной прибыли (NOI)</strong> от сдачи 28 арендных юнитов и программ — <strong>~$175 000 – $220 000 в год на каждого</strong> (<strong>~10–12% годовых</strong>) начиная с 22-го месяца проекта.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ТАРИФНАЯ СЕТКА КЛУБНОГО ЧЛЕНСТВА (28 АРЕНДНЫХ ЮНИТОВ) -->
+      <h3 class="card-title" style="margin-bottom: 18px;">Программа долгосрочного клубного членства (All-Inclusive Longevity Membership)</h3>
+      <div class="grid grid-3" style="margin-bottom: 28px;">
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.75rem;">20 ЮНИТОВ · 65–80 М²</div>
+          <h4 class="card-title" style="margin: 6px 0;">Valley Studio (Терраса)</h4>
+          <div class="mono gold-text" style="font-size: 1.55rem; font-weight: 700; margin: 10px 0;">$7 500 <span style="font-size: 0.9rem; font-weight: 400; color: var(--text-muted);">/ мес ($90 000 / год)</span></div>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">Контракт на <strong>6 или 12 месяцев</strong>. Идеальный формат индивидуального или парного восстановления без обременения покупкой недвижимости.</p>
+        </div>
+        <div class="card card-gold">
+          <div class="mono gold-text" style="font-size: 0.75rem;">14 ЮНИТОВ · 110–140 М²</div>
+          <h4 class="card-title" style="margin: 6px 0;">Cascade Villa (Вид на реку)</h4>
+          <div class="mono gold-text" style="font-size: 1.55rem; font-weight: 700; margin: 10px 0;">$12 000 <span style="font-size: 0.9rem; font-weight: 400; color: var(--text-muted);">/ мес ($144 000 / год)</span></div>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">Контракт на <strong>12 месяцев</strong> (для клубных вилл). Два этажа, камин в известняке, второй свет, приватный онсэн на террасе.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.75rem;">6 ЮНИТОВ · 90–110 М²</div>
+          <h4 class="card-title" style="margin: 6px 0;">Sky Capsule (Над каньоном)</h4>
+          <div class="mono gold-text" style="font-size: 1.55rem; font-weight: 700; margin: 10px 0;">$16 000 <span style="font-size: 0.9rem; font-weight: 400; color: var(--text-muted);">/ мес ($192 000 / год)</span></div>
+          <p style="font-size: 0.88rem; color: var(--text-secondary); margin: 0;">Ретрит-контракт на <strong>6 месяцев</strong>. Подвесной модуль на вантах со стеклянным полом над водопадом и прямой подачей аэроионов.</p>
+        </div>
+      </div>
+
+      <!-- ОПЕРАЦИОННЫЕ ПОКАЗАТЕЛИ -->
+      <div class="grid grid-4">
+        <div class="card">
+          <div class="mono muted-text" style="font-size: 0.72rem;">ВАЛОВЫЙ ДОХОД (ARR, 90% ЗАГРУЗКА)</div>
+          <div class="mono gold-text" style="font-size: 1.6rem; font-weight: 700; margin-top: 6px;">~$4.8M / год</div>
+        </div>
+        <div class="card">
+          <div class="mono muted-text" style="font-size: 0.72rem;">ОПЕРАЦИОННЫЕ РАСХОДЫ (OPEX)</div>
+          <div class="mono" style="font-size: 1.6rem; font-weight: 700; margin-top: 6px;">~$1.8M / год</div>
+        </div>
+        <div class="card card-bio">
+          <div class="mono muted-text" style="font-size: 0.72rem;">ЧИСТЫЙ ОПЕРАЦИОННЫЙ ДОХОД (NOI)</div>
+          <div class="mono bio-text" style="font-size: 1.6rem; font-weight: 700; margin-top: 6px;">~$3.0M / год</div>
+        </div>
+        <div class="card">
+          <div class="mono muted-text" style="font-size: 0.72rem;">ОКУПАЕМОСТЬ / РЕЗЕРВНЫЙ ФОНД</div>
+          <div class="mono gold-text" style="font-size: 1.6rem; font-weight: 700; margin-top: 6px;">6.5–8 лет <span style="font-size: 0.85rem; color: var(--text-secondary);">(≥15% в резерв)</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 10: ЮРИДИЧЕСКАЯ КРЕПОСТЬ — УСТАВ ЗПК «ДОЛГОЛЕТИЕ» -->
+  <section id="charter" class="section">
+    <div class="container" data-tab-group="charter">
+      <div class="section-header">
+        <span class="eyebrow">09 · ЮРИДИЧЕСКАЯ АРХИТЕКТУРА И ЗАЩИТА АКТИВОВ</span>
+        <h2 class="section-title">Устав Закрытого Потребительского Кооператива «Долголетие» (ЗПК «Долголетие»)</h2>
+        <p class="section-lead">
+          Правовая форма по Закону РФ «О потребительской кооперации» и Гражданскому кодексу РФ гарантирует полную защиту от рейдерства, дробления, спекулятивной перепродажи и внешних кредиторов. Местонахождение: посёлок Мезмай, Апшеронский район, Краснодарский край.
+        </p>
+      </div>
+
+      <div class="tabs">
+        <button class="tab-btn active" type="button" data-tab-target="art1">Статья 1 · Цели и предмет</button>
+        <button class="tab-btn" type="button" data-tab-target="art2">Статья 2 · Неделимый фонд</button>
+        <button class="tab-btn" type="button" data-tab-target="art3">Статья 3 · Паи и 1 голос</button>
+        <button class="tab-btn" type="button" data-tab-target="art4">Статья 4 · Этический совет (75%)</button>
+        <button class="tab-btn" type="button" data-tab-target="art5">Статья 5 · Доходы и резерв</button>
+        <button class="tab-btn" type="button" data-tab-target="code">Кодекс сооснователя</button>
+      </div>
+
+      <div class="tab-panel active" data-tab-panel="art1">
+        <div class="card card-gold">
+          <h3 class="card-title">Статья 1. Цели и предмет деятельности Кооператива</h3>
+          <p style="color: var(--text-secondary);"><strong>1.1.</strong> Главная цель — удовлетворение материальных, оздоровительных, рекреационных и культурных потребностей пайщиков путём создания и совместной эксплуатации автономного научно-климатического кластера активного долголетия в п. Мезмай.</p>
+          <ul class="clean-list">
+            <li>Генерация и распределение экологически чистой энергии малой ГЭС на реке Курджипс;</li>
+            <li>Каптаж, очистка и распределение природной родниковой воды;</li>
+            <li>Строительство и эксплуатация жилого фонда, скального велнес-центра и сети терренкуров;</li>
+            <li>Организация органического пермакультурного земледелия без применения пестицидов и химикатов;</li>
+            <li>Ведение долгосрочной исследовательской биомедицинской программы по замедлению темпов старения пайщиков.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="art2">
+        <div class="card card-bio">
+          <h3 class="card-title">Статья 2. Имущество и Неделимый фонд Кооператива</h3>
+          <p style="color: var(--text-secondary);"><strong>2.1.</strong> Имущество формируется за счёт паевых, вступительных и членских взносов, а также доходов от уставной деятельности. <strong>2.2. Положение о Неделимом фонде:</strong></p>
+          <ul class="clean-list bio">
+            <li>В Неделимый фонд бессрочно включаются: 1) земельные участки кластера в бассейне р. Курджипс; 2) гидротехнические сооружения и оборудование малой деривационной ГЭС; 3) магистральные инженерные сети (водовод, электросети, закрытые очистные сооружения); 4) здание скального научно-велнес центра и дорожно-тоннельная инфраструктура.</li>
+            <li><strong>Железный иммунитет активов:</strong> имущество Неделимого фонда не подлежит разделу между пайщиками, отчуждению в пользу третьих лиц, передаче в залог, аресту по личным обязательствам пайщиков или выделу в натуре при выходе пайщика из Кооператива.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="art3">
+        <div class="card card-gold">
+          <h3 class="card-title">Статья 3. Членство в Кооперативе и принцип «Один пайщик — один голос»</h3>
+          <ul class="clean-list">
+            <li><strong>Пайщики-сооснователи (Синдикат):</strong> 12 человек, внесших целевой взнос на создание инфраструктуры первой очереди ($1.8M или рублёвый эквивалент). Обладают постоянным правом проживания в Cascade Villas и долей в операционных дивидендах.</li>
+            <li><strong>Ассоциированные пайщики (Резиденты):</strong> физические лица, заключившие договор долгосрочного членства на 6–12 месяцев для проживания в Valley Studio и Sky Capsule.</li>
+            <li><strong>Демократическое равенство управления (п. 3.3):</strong> действует принцип <strong>«Один пайщик — один голос»</strong> независимо от размера паевого взноса — исключая доминирование одного крупного игрока.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="art4">
+        <div class="card card-bio">
+          <h3 class="card-title">Статья 4. Этический совет и фильтр сообщества (порог 75%)</h3>
+          <ul class="clean-list bio">
+            <li><strong>Постоянный орган:</strong> Этический совет избирается Общим собранием сроком на <strong>3 года</strong>.</li>
+            <li><strong>Запрет открытого рынка:</strong> никакая недвижимость и никакое право проживания в посёлке не могут быть проданы или сданы в субаренду на открытом рынке случайным лицам.</li>
+            <li><strong>Обязательный 3-шаговый допуск кандидата:</strong> 1) личное собеседование на совпадение ценностей (культура тишины, экологическая ответственность, ненасилие); 2) первичное медико-биологическое анкетирование; 3) подписание Декларации резидента посёлка «Долголетие».</li>
+            <li><strong>Порог утверждения:</strong> решение принимается при одобрении <strong>не менее 75% голосов</strong> членов Этического совета.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="art5">
+        <div class="card card-gold">
+          <h3 class="card-title">Статья 5. Распределение доходов и Резервный фонд</h3>
+          <ul class="clean-list">
+            <li><strong>1-я очередь:</strong> покрытие затрат на содержание инфраструктуры, медицины, органического питания, сервиса и фонда оплаты труда персонала (OPEX).</li>
+            <li><strong>2-я очередь:</strong> не менее <strong>15% чистой прибыли</strong> направляется в Резервный фонд модернизации оборудования малой ГЭС и биомедицинских технологий.</li>
+            <li><strong>3-я очередь:</strong> оставшаяся часть чистой прибыли распределяется в виде кооперативных выплат (дивидендов) между пайщиками-сооснователями пропорционально их доле участия.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="code">
+        <div class="card card-bio">
+          <h3 class="card-title">Кодекс резидента и сооснователя посёлка «Долголетие»</h3>
+          <ul class="clean-list bio">
+            <li><strong>Регламент тишины:</strong> строгий запрет на шумную моторную технику, агрессивную акустику, ночные вечеринки и развлекательные полёты вертолётов (вертолётная площадка — только для делового трансфера и санавиации).</li>
+            <li><strong>Экологическая дисциплина:</strong> использование исключительно биоразлагаемой бытовой химии, раздельный сбор отходов и поддержание принципа <em>Zero Waste</em>.</li>
+            <li><strong>Защита целостности сообщества:</strong> запрет на передачу пая или субаренду виллы третьим лицам без квалифицированного одобрения Этического совета (≥ 75%).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 11: ОТБОР 12 СООСНОВАТЕЛЕЙ И 3-ДНЕВНЫЙ ТЕСТ-РЕТРИТ В МЕЗМАЕ -->
+  <section id="syndicate" class="section section-alt">
+    <div class="container" data-tab-group="retreat">
+      <div class="section-header">
+        <span class="eyebrow">10 · СИНДИКАТ 12 СООСНОВАТЕЛЕЙ И РЕТРИТ В МЕЗМАЕ</span>
+        <h2 class="section-title">Критерии отбора архитекторов среды и почасовая программа 3-дневного тест-ретрита</h2>
+        <p class="section-lead">
+          Мы не продаём участие по буклетам. После подачи заявки с рекомендацией, видео-эссе <em>«Зачем мне Мезмай и что я хочу создать в следующие 30 лет здоровой жизни?»</em> и подтверждения свободного личного капитала от $1.8M без долгов, каждый кандидат проходит трёхдневный полевой ретрит в Мезмае.
+        </p>
+      </div>
+
+      <!-- МАТРИЦА КОМПЕТЕНЦИЙ 12 МЕСТ -->
+      <div class="grid grid-5" style="margin-bottom: 36px;">
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.78rem; font-weight: 700;">2–3 МЕСТА</div>
+          <h4 style="margin: 6px 0;">Биотех и медицина</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Эксперты в превентивной геронтологии, клеточной биологии и фармакологии.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.78rem; font-weight: 700;">2–3 МЕСТА</div>
+          <h4 style="margin: 6px 0;">IT и энергетика</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Создатели тех-компаний, специалисты Smart Grid, автоматизации и ВИЭ.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.78rem; font-weight: 700;">2 МЕСТА</div>
+          <h4 style="margin: 6px 0;">Архитектура и эко</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Профессионалы ландшафтного дизайна, биоклиматики и пермакультуры.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.78rem; font-weight: 700;">2–3 МЕСТА</div>
+          <h4 style="margin: 6px 0;">Наука и культура</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Философы, педагоги и меценаты, формирующие культурную повестку.</p>
+        </div>
+        <div class="card">
+          <div class="mono bio-text" style="font-size: 0.78rem; font-weight: 700;">2 МЕСТА</div>
+          <h4 style="margin: 6px 0;">Стратеги бизнеса</h4>
+          <p style="font-size: 0.85rem; color: var(--text-secondary); margin: 0;">Опытные предприниматели-организаторы, умеющие строить долгие системы.</p>
+        </div>
+      </div>
+
+      <!-- ПРОГРАММА 3-ДНЕВНОГО РЕТРИТА -->
+      <div class="tabs">
+        <button class="tab-btn active" type="button" data-tab-target="day1">День 1 · Декомпрессия и костёр без статусов</button>
+        <button class="tab-btn" type="button" data-tab-target="day2">День 2 · Энергия Курджипса и полевой аудит</button>
+        <button class="tab-btn" type="button" data-tab-target="day3">День 3 · Круг сооснователей и Soft Term Sheet</button>
+      </div>
+
+      <div class="tab-panel active" data-tab-panel="day1">
+        <div class="card card-gold">
+          <ul class="clean-list">
+            <li><strong class="mono gold-text">14:00 – 16:00 | Прибытие и трансфер:</strong> встреча кандидатов (аэропорт Сочи / Минеральные Воды / ж/д станция Горячий Ключ) и живописный подъём в Мезмай через Апшеронский горный коридор.</li>
+            <li><strong class="mono gold-text">16:00 – 17:30 | Заселение и цифровой детокс:</strong> размещение в приватном горном шале; добровольная сдача смартфонов в сейф («Режим тишины») для полной перезагрузки нервной системы.</li>
+            <li><strong class="mono gold-text">18:00 – 19:30 | Ужин чистых вкусов:</strong> тёплый ужин из локальных органических продуктов: печёные горные корнеплоды, свежая речная форель, молодой козий сыр.</li>
+            <li><strong class="mono gold-text">20:00 – 22:00 | Вечерний костёр без статусов:</strong> чайная церемония на высокогорных травах (чабрец, душица, дикая мята) и неформальный круг — разговор о личных мечтах, здоровье и планах на следующие 30–40 лет активной жизни.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="day2">
+        <div class="card card-bio">
+          <ul class="clean-list bio">
+            <li><strong class="mono bio-text">07:30 – 08:30 | Пробуждение и родниковая гидратация:</strong> прогулка босиком по росе, гимнастика цигун на террасе и первый глоток живой воды прямо из реликтового скального источника.</li>
+            <li><strong class="mono bio-text">09:00 – 13:00 | Полевая экспедиция по ключевым точкам:</strong> <strong>Точка 1 (Створ ГЭС)</strong> — осмотр 18-метрового перепада Курджипса; <strong>Точка 2 (Надпойменная терраса)</strong> — каждый кандидат встаёт на место своей будущей <em>Cascade Villa</em>; <strong>Точка 3 (Водопад Исиченко)</strong> — замер плотности отрицательных аэроионов портативным ионометром прямо у воды.</li>
+            <li><strong class="mono bio-text">13:30 – 15:00 | Обед на лесной террасе.</strong></li>
+            <li><strong class="mono bio-text">15:30 – 18:00 | Подъём на Орлиную полку (Скалу Ленина):</strong> осмотр точки посадки консольного велнес-центра и 30 минут совместной медитации в абсолютной тишине горного амфитеатра.</li>
+            <li><strong class="mono bio-text">19:00 – 22:00 | Банный протокол восстановления:</strong> парение на кавказских пихтовых вениках, купание в ледяной проточной купели Курджипса, соляная комната.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="tab-panel" data-tab-panel="day3">
+        <div class="card card-gold">
+          <ul class="clean-list">
+            <li><strong class="mono gold-text">08:30 – 09:30 | Завтрак долгожителей:</strong> горные ягоды, орехи, ферментированные каши и мезмайский мёд.</li>
+            <li><strong class="mono gold-text">10:00 – 12:30 | Круг сооснователей:</strong> презентация финальной дорожной карты, разбор Устава ЗПК и статьи о неделимом фонде, выбор и бронирование конкретных участков вилл на карте Мезмая с согласованием будущих интерьеров.</li>
+            <li><strong class="mono gold-text">13:00 – 14:00 | Подписание меморандума:</strong> заключительный обед и подписание протокола о намерениях (<em>Soft Term Sheet</em>) кандидатами, прошедшими ценностный фильтр.</li>
+            <li><strong class="mono gold-text">15:00 | Обратный трансфер.</strong></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 12: КАДАСТР ЗЕМЛИ, ГРАФИК НУЛЕВОГО ЦИКЛА И ДОРОЖНАЯ КАРТА -->
+  <section id="roadmap" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow bio">11 · ЗЕМЕЛЬНЫЙ АУДИТ, НУЛЕВОЙ ЦИКЛ (10 МЕС.) И ДОРОЖНАЯ КАРТА</span>
+        <h2 class="section-title">Инженерный старт в Мезмае: 12–15 га земли, 4 ведомства и график стройки</h2>
+        <p class="section-lead">
+          Целевой земельный массив в п. Мезмай составляет <strong>12–15 гектаров</strong> (8–10 га надпойменная терраса под жильё; 2–3 га скальный уступ под велнес-центр; 2–3 га береговая полоса под тракт ГЭС и эко-парк) на землях населённых пунктов или рекреации с ВРИ <strong>9.2.1</strong> («Санаторная деятельность»), <strong>5.0</strong> («Отдых») и <strong>2.1.1</strong> («Малоэтажная жилая застройка»). Прибрежная полоса (50 м) и водоохранная зона Курджипса (100 м) остаются нетронутыми; все дома выносятся строго за 100-метровую линию.
+        </p>
+      </div>
+
+      <!-- СОГЛАСОВАНИЯ И ПОЛЕВАЯ ГЕОДЕЗИЯ -->
+      <div class="grid grid-2" style="margin-bottom: 32px;">
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Государственное ведомство</th>
+                <th>Предмет согласования</th>
+                <th>Срок</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Администрация Апшеронского района</strong></td>
+                <td>Предварительное согласование аренды с выкупом и приведение ВРИ</td>
+                <td class="mono">30 дн.</td>
+              </tr>
+              <tr>
+                <td><strong>Кубанское БВУ</strong></td>
+                <td>Решение о предоставлении водного объекта в пользование для ГЭС без изъятия стока</td>
+                <td class="mono">45 дн.</td>
+              </tr>
+              <tr>
+                <td><strong>Минприроды Краснодарского края</strong></td>
+                <td>Согласование трассы подземного водовода 420 м и заключение ОВОС</td>
+                <td class="mono">30 дн.</td>
+              </tr>
+              <tr>
+                <td><strong>Росреестр</strong></td>
+                <td>Постановка массива на кадастр, проверка отсутствия наложений на лесфонд</td>
+                <td class="mono">14 дн.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem; margin-bottom: 10px;">ТЗ ДЛЯ ПОЛЕВОЙ ГЕОДЕЗИЧЕСКОЙ ГРУППЫ</div>
+          <ul class="clean-list">
+            <li><strong>Топосъёмка М 1:500 с горизонталями через 0.5 м:</strong> точная врезка каскадных фундаментов в рельеф плюс подеревная фиксация вековых пихт, буков и тисов (принцип <strong>100% сохранения реликтовых деревьев</strong>).</li>
+            <li><strong>Георадарное профилирование карста (глубина до 25 м):</strong> подповерхностное сканирование известняка под скальным велнес-центром для исключения скрытых пустот.</li>
+            <li><strong>Гидрологический замер меженного створа:</strong> установка ультразвукового расходомера на Курджипсе для суточной фиксации профиля русла и скорости течения.</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- ДИАГРАММА ГАНТА НУЛЕВОГО ЦИКЛА (10 МЕСЯЦЕВ) -->
+      <div class="card" style="margin-bottom: 32px;">
+        <div class="mono bio-text" style="font-size: 0.74rem; margin-bottom: 6px;">ДИАГРАММА ГАНТА НУЛЕВОГО ЦИКЛА В МЕЗМАЕ (МЕСЯЦЫ 1–10)</div>
+        <div style="display: grid; grid-template-columns: 270px 1fr; gap: 16px; margin-bottom: 8px; padding-bottom: 6px; border-bottom: 1px solid var(--border-strong); font-family: var(--font-mono); font-size: 0.72rem; color: var(--gold);">
+          <div>ЭТАП РАБОТ</div>
+          <div style="display: grid; grid-template-columns: repeat(10, 1fr); text-align: center;">
+            <span>М1</span><span>М2</span><span>М3</span><span>М4</span><span>М5</span><span>М6</span><span>М7</span><span>М8</span><span>М9</span><span>М10</span>
+          </div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>1. Георадар карста и гидрохимия</strong></div>
+          <div class="gantt-track"><div class="gantt-bar" style="left: 0%; width: 20%;">Мес. 1–2</div></div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>2. Топосъёмка М 1:500 и подеревная</strong></div>
+          <div class="gantt-track"><div class="gantt-bar" style="left: 10%; width: 20%;">Мес. 2–3</div></div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>3. Защита склонов и подъезд Нижегородская</strong></div>
+          <div class="gantt-track"><div class="gantt-bar gold" style="left: 20%; width: 20%;">Мес. 3–4</div></div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>4. Строительный эко-городок (Zero Waste)</strong></div>
+          <div class="gantt-track"><div class="gantt-bar gold" style="left: 30%; width: 20%;">Мес. 4–5</div></div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>5. Донный водозабор и водовод 420 м</strong></div>
+          <div class="gantt-track"><div class="gantt-bar" style="left: 40%; width: 30%;">Мес. 5–7</div></div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>6. Машзал ГЭС и 2 турбины по 100 кВт</strong></div>
+          <div class="gantt-track"><div class="gantt-bar" style="left: 60%; width: 20%;">Мес. 7–8</div></div>
+        </div>
+        <div class="gantt-row">
+          <div style="font-size: 0.85rem;"><strong>7. Свайные поля вилл в известняк</strong></div>
+          <div class="gantt-track"><div class="gantt-bar gold" style="left: 70%; width: 30%;">Мес. 8–10</div></div>
+        </div>
+        <div class="gantt-row" style="border-bottom: none;">
+          <div style="font-size: 0.85rem;"><strong>8. 15-м грунтовые анкеры велнес-скалы</strong></div>
+          <div class="gantt-track"><div class="gantt-bar gold" style="left: 80%; width: 20%;">Мес. 9–10</div></div>
+        </div>
+      </div>
+
+      <!-- 4 ФАЗЫ ПОЛНОЙ ДОРОЖНОЙ КАРТЫ -->
+      <div class="grid grid-4">
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem;">ФАЗА 1 · МЕСЯЦЫ 1–6</div>
+          <h4 style="margin: 6px 0;">Изыскания, право и аудит</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Мониторинг воздуха, радиации, аэроионов и воды; регистрация ЗПК «Долголетие», закрытие синдиката 12 партнёров, кадастр и БВУ.</p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem;">ФАЗА 2 · МЕСЯЦЫ 7–18</div>
+          <h4 style="margin: 6px 0;">Инфраструктурный базис</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Подъездной тоннель и периметральный паркинг, вертолётная площадка санавиации, ввод малой ГЭС (125–200 кВт), BESS и гравитационных водоводов.</p>
+        </div>
+        <div class="card">
+          <div class="mono gold-text" style="font-size: 0.74rem;">ФАЗА 3 · МЕСЯЦЫ 19–32</div>
+          <h4 style="margin: 6px 0;">Девелопмент первой очереди</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Скальный велнес-центр с инфинити-бассейном, 40 резиденций (20 Studios, 14 Villas, 6 Sky Capsules), запуск теплиц и терренкуров (в ускоренном инвест-графике — с 13–20 мес.).</p>
+        </div>
+        <div class="card card-bio">
+          <div class="mono bio-text" style="font-size: 0.74rem;">ФАЗА 4 · МЕСЯЦЫ 21–33+</div>
+          <h4 style="margin: 6px 0;">Заселение и научная когорта</h4>
+          <p style="font-size: 0.86rem; color: var(--text-secondary); margin: 0;">Заселение резидентов, выход на дивидендные выплаты сооснователям с 22-го месяца и многолетний биомониторинг для публикаций в <em>Nature Aging</em>.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ВИЗУАЛЬНАЯ ГАЛЕРЕЯ ПРОЕКТА -->
+  <section id="gallery" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">12 · ВИЗУАЛЬНАЯ ГАЛЕРЕЯ ПРОЕКТА (МЕЗМАЙ)</span>
+        <h2 class="section-title">Ключевые ракурсы кластера «Долголетие»</h2>
+        <p class="section-lead">Нажмите на любой кадр, чтобы открыть его в полноэкранном режиме. (Представлены 6 готовых визуализаций проекта; ещё 7 дополнительных ракурсов могут быть добавлены в галерею по готовности.)</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-card" data-lightbox data-title="1. Общая аэропанорама кластера в Мезмае" data-desc="Террасные дома с зелёными крышами на склоне, консольный велнес-центр, две подвесные капсулы над рекой Курджипс и горный водопад.">
+          <img src="assets/mezmay/cluster_panorama.jpg" alt="Аэропанорама кластера" />
+          <div class="media-caption"><strong>Аэропанорама каньона:</strong> террасы, мосты и велнес-утёс</div>
+        </div>
+        <div class="gallery-card" data-lightbox data-title="2. Деривационная микро-ГЭС на р. Курджипс" data-desc="Компактная станция без плотины с отводным сланцевым каналом у водопада, 125–200 кВт чистой базовой энергии.">
+          <img src="assets/mezmay/micro_hydro.jpg" alt="Микро-ГЭС на Курджипсе" />
+          <div class="media-caption"><strong>Микро-ГЭС Net-Zero:</strong> бесплотинная станция у водопада</div>
+        </div>
+        <div class="gallery-card" data-lightbox data-title="3. Экстерьер Cascade Villa в сумерках" data-desc="Живая кровля, кавказский бук, радиусное панорамное остекление и парящая терраса с кедровой купелью онсэн.">
+          <img src="assets/mezmay/cascade_villa_exterior.jpg" alt="Экстерьер Cascade Villa" />
+          <div class="media-caption"><strong>Cascade Villa (Экстерьер):</strong> онсэн над горной рекой</div>
+        </div>
+        <div class="gallery-card" data-lightbox data-title="4. 3D-интерьер Cascade Villa" data-desc="Двусветная гостиная с камином в известняковой колонне, балками из бука и выходом на террасу с купелью.">
+          <img src="assets/mezmay/cascade_villa_interior.jpg" alt="3D-интерьер Cascade Villa" />
+          <div class="media-caption"><strong>Cascade Villa (Интерьер):</strong> второй свет и 2700K</div>
+        </div>
+        <div class="gallery-card" data-lightbox data-title="5. Главный экран веб-платформы" data-desc="Дизайн-концепт флагманской цифровой витрины «Долголетие» на высоте 750 метров в Мезмае.">
+          <img src="assets/mezmay/website_showcase.jpg" alt="Витрина сайта" />
+          <div class="media-caption"><strong>Цифровая концепция:</strong> витрина экополиса</div>
+        </div>
+        <div class="gallery-card" data-lightbox data-title="6. Исходная концепция горного амфитеатра" data-desc="Полная интеграция тоннельного въезда, вертолётной площадки, ветропарка на хребте и водной энергетики.">
+          <img src="assets/mezmay/concept_panorama.jpg" alt="Концепция амфитеатра" />
+          <div class="media-caption"><strong>Общий мастер-концепт:</strong> замкнутый контур</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- БЛОК 13: ФОРМА ЗАКРЫТОЙ ЗАЯВКИ И ФУТЕР -->
+  <section id="apply" class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items: start;">
+        <div>
+          <span class="eyebrow">13 · ЗАКРЫТЫЙ ОТБОР ЭТИЧЕСКОГО СОВЕТА</span>
+          <h2 class="section-title">Готовы сменить токсичную гонку мегаполиса на управляемое долголетие на высоте 750 метров?</h2>
+          <p class="section-lead" style="margin-bottom: 24px;">
+            Заполните карточку кандидата для рассмотрения Этическим советом ЗПК «Долголетие». После проверки ценностного соответствия и отсутствия кредитного плеча мы согласуем даты вашего участия в 3-дневном ознакомительном ретрите в Мезмае.
+          </p>
+          <div class="card card-bio">
+            <div class="mono bio-text" style="font-size: 0.74rem; margin-bottom: 8px;">ПРИНЦИПЫ ОТБОРА И КОНФИДЕНЦИАЛЬНОСТЬ</div>
+            <ul class="clean-list bio">
+              <li>Приём новых участников одобряется Этическим советом (порог <strong>≥ 75% голосов</strong>).</li>
+              <li>Отсутствие открытых рыночных продаж и случайного массового туризма.</li>
+              <li>Сформированная заявка открывается в виде готового досье для копирования и передачи координаторам.</li>
+            </ul>
+          </div>
+        </div>
+
+        <form id="ethicsApplicationForm" class="card card-gold" style="display: grid; gap: 16px;">
+          <h3 class="card-title" style="margin: 0;">Анкета кандидата · ЗПК «Долголетие»</h3>
+
+          <div>
+            <label for="appName" style="display: block; font-size: 0.84rem; margin-bottom: 6px; color: var(--text-secondary);">Ваше имя и фамилия *</label>
+            <input id="appName" class="form-field" type="text" required placeholder="Например: Александр Соколов" />
+          </div>
+
+          <div>
+            <label for="appDomain" style="display: block; font-size: 0.84rem; margin-bottom: 6px; color: var(--text-secondary);">Сфера созидания и ключевая экспертиза</label>
+            <input id="appDomain" class="form-field" type="text" placeholder="Биотехнологии / IT и энергетика / Архитектура / Наука / Стратегия" />
+          </div>
+
+          <div>
+            <label for="appFormat" style="display: block; font-size: 0.84rem; margin-bottom: 6px; color: var(--text-secondary);">Формат участия</label>
+            <select id="appFormat" class="form-field">
+              <option value="Сооснователь синдиката (12 мест · Cascade Villa · $1.8M без кредитов)">Сооснователь синдиката (12 мест · Cascade Villa · $1.8M без кредитов)</option>
+              <option value="Резидент All-Inclusive Membership (Valley Studio / Cascade Villa / Sky Capsule · 6–12 мес.)">Резидент All-Inclusive Membership (6 или 12 месяцев)</option>
+              <option value="Научный партнёр / исследователь в области доказательной биогеронтологии">Научный партнёр / исследователь в области биогеронтологии</option>
+            </select>
+          </div>
+
+          <div>
+            <label for="appEssay" style="display: block; font-size: 0.84rem; margin-bottom: 6px; color: var(--text-secondary);">Краткое эссе: «Зачем мне Мезмай и чем я хочу наполнить следующие 30 лет здоровой жизни?» *</label>
+            <textarea id="appEssay" class="form-field" rows="4" required placeholder="Поделитесь вашими ценностями, отношением к культуре тишины и научным интересом..."></textarea>
+          </div>
+
+          <div>
+            <label for="appContact" style="display: block; font-size: 0.84rem; margin-bottom: 6px; color: var(--text-secondary);">Контакт для связи (Telegram, Email или телефон) *</label>
+            <input id="appContact" class="form-field" type="text" required placeholder="@username / email@domain.com / +7..." />
+          </div>
+
+          <button class="btn btn-gold" type="submit" style="width: 100%; padding: 14px;">Сформировать досье для Этического совета</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer style="padding: 40px 0; background: var(--bg-secondary);">
+    <div class="container" style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; font-size: 0.85rem; color: var(--text-muted);">
+      <div>
+        <strong style="color: var(--gold); letter-spacing: 0.08em;">ЗПК «ДОЛГОЛЕТИЕ»</strong> · п. Мезмай, Апшеронский район, Краснодарский край (750 м н.у.м., р. Курджипс)
+      </div>
+      <div class="mono" style="font-size: 0.76rem;">
+        100% NET-ZERO · $0 КРЕДИТОВ · 50–100 РЕЗИДЕНТОВ · НАУКА УРОВНЯ NATURE AGING
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX MODAL -->
+  <div id="lightboxModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="modal-box">
+      <button id="lightboxClose" class="icon-btn" type="button" style="position: absolute; top: 18px; right: 18px;" aria-label="Закрыть">✕</button>
+      <h3 id="lightboxTitle" class="card-title" style="padding-right: 42px;"></h3>
+      <img id="lightboxImg" src="" alt="" style="width: 100%; max-height: 62vh; object-fit: contain; border-radius: var(--radius-sm); margin: 12px 0;" />
+      <p id="lightboxDesc" style="margin: 0; color: var(--text-secondary);"></p>
+    </div>
+  </div>
+
+  <!-- APPLICATION DOSSIER MODAL -->
+  <div id="dossierModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="dossierTitle">
+    <div class="modal-box">
+      <button id="dossierClose" class="icon-btn" type="button" style="position: absolute; top: 18px; right: 18px;" aria-label="Закрыть">✕</button>
+      <span class="badge bio" style="margin-bottom: 10px;">ДОСЬЕ СФОРМИРОВАНО НА КЛИЕНТСКОЙ СТОРОНЕ</span>
+      <h3 id="dossierTitle" class="card-title">Ваша заявка для Этического совета ЗПК «Долголетие»</h3>
+      <pre id="dossierBody" class="mono" style="white-space: pre-wrap; background: var(--bg-primary); padding: 18px; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle); font-size: 0.85rem; color: var(--text-primary); margin: 14px 0;"></pre>
+      <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: flex-end;">
+        <button id="dossierCopyBtn" class="btn btn-gold" type="button">Скопировать текст заявки</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
